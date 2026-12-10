@@ -1036,7 +1036,7 @@
       ]
     }
   ],
-  "checked_at": "2026-12-10T05:23:45+00:00",
+  "checked_at": "2026-12-10T05:28:18+00:00",
   "bases": {
     "x64": "6.4.14",
     "x86": "6.4.14"
@@ -1074,8 +1074,10 @@
       "x64",
       "x86"
     ],
-    "candidate_versions": 415,
-    "installer_links": 830,
+    "candidate_versions": 50415,
+    "installer_links": 100830,
+    "checked_links": 830,
+    "remaining_links": 100000,
     "counts": {
       "available": 50,
       "not_found": 780,

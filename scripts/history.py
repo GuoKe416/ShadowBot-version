@@ -114,17 +114,22 @@ def merge_history(root: Path, directory: Path) -> dict:
             if existing.get("checked_at", "") <= result["checked_at"]:
                 merge_probe(records, state, result)
     shards = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((root / ".state/history").glob("*.json"))]
-    expected = set(range(config["history_scan"]["start_major"], upper_bound(config, state).major + 1))
+    upper = max(Version.parse(shard["upper_bound"]) for shard in shards)
+    expected = set(range(config["history_scan"]["start_major"], upper.major + 1))
     present = {shard["signature"]["major"] for shard in shards}
+    planned_versions = sum(len(historical_versions(major, upper, config["history_scan"])) for major in expected)
+    checked_links = sum(sum(shard["counts"].values()) for shard in shards)
     catalog["history_scan"] = {
         "started_at": min(shard["started_at"] for shard in shards),
         "checked_at": max(shard["checked_at"] for shard in shards),
         "lower_bound": f"{config['history_scan']['start_major']}.0.0",
-        "upper_bound": str(max(Version.parse(shard["upper_bound"]) for shard in shards)),
+        "upper_bound": str(upper),
         "max_minor": config["history_scan"]["max_minor"], "max_patch": config["history_scan"]["max_patch"],
         "architectures": list(ARCHITECTURES),
-        "candidate_versions": sum(shard["candidate_versions"] for shard in shards),
-        "installer_links": sum(shard["installer_links"] for shard in shards),
+        "candidate_versions": planned_versions,
+        "installer_links": planned_versions * len(ARCHITECTURES),
+        "checked_links": checked_links,
+        "remaining_links": planned_versions * len(ARCHITECTURES) - checked_links,
         "counts": {status: sum(shard["counts"][status] for shard in shards)
                    for status in ("available", "not_found", "error")},
         "complete": expected <= present and all(shard["complete"] for shard in shards),

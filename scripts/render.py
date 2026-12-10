@@ -106,7 +106,7 @@ def readme(catalog: dict, config: dict) -> str:
     bases = catalog.get("bases", {})
     history = catalog.get("history_scan")
     history_line = (f"历史补扫：**{history['lower_bound']} → {history['upper_bound']}**（次版本、补丁号均不超过 {history['max_patch']}），"
-                    f"x64 / x86 共检查 **{history['installer_links']:,}** 条候选链接；可用 **{history['counts']['available']}**，"
+                    f"x64 / x86 已检查 **{history.get('checked_links', sum(history['counts'].values())):,} / {history['installer_links']:,}** 条候选链接；可用 **{history['counts']['available']}**，"
                     f"不存在 **{history['counts']['not_found']:,}**，待复查 **{history['counts']['error']}**。"
                     f"{'本范围已完成。' if history['complete'] else '尚未完成全部范围。'}") if history else "历史补扫尚未汇总，请查看 [历史扫描任务](https://github.com/" + repo + "/actions/workflows/history.yml)。"
     return f'''# ShadowBot-version
@@ -193,7 +193,7 @@ def render_all(root: Path, catalog: dict, config: dict) -> None:
         "LATEST_DOWNLOAD": latest_download,
         "HISTORY_RANGE": f"{history.get('lower_bound', '1.0.0')} → {history.get('upper_bound', records[0]['version'] if records else config['initial_version'])}",
         "HISTORY_STATUS": ("本范围已完成 · " if history.get("complete") else "尚未完成 · ") + local_time(history.get("checked_at")) if history else "等待首次汇总",
-        "HISTORY_COUNTS": (f"{history['candidate_versions']:,} 个候选版本 / {history['installer_links']:,} 条链接 · 可用 {counts.get('available', 0):,} · 不存在 {counts.get('not_found', 0):,} · 待复查 {counts.get('error', 0):,}") if history else "结果将在分片扫描完成后汇总",
+        "HISTORY_COUNTS": (f"{history['candidate_versions']:,} 个候选版本 · 已检查 {history.get('checked_links', sum(counts.values())):,} / {history['installer_links']:,} 条链接 · 可用 {counts.get('available', 0):,} · 不存在 {counts.get('not_found', 0):,} · 待复查 {counts.get('error', 0):,}") if history else "结果将在分片扫描完成后汇总",
     }
     page = (root / "site/template.html").read_text(encoding="utf-8")
     for key, value in substitutions.items():
