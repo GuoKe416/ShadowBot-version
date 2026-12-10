@@ -9,7 +9,7 @@
           "version": "6.4.14",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x64.exe",
-          "checked_at": "2026-12-10T04:18:06+00:00",
+          "checked_at": "2026-12-10T05:03:57+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 736037696,
@@ -24,7 +24,7 @@
           "version": "6.4.14",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x86.exe",
-          "checked_at": "2026-12-10T04:18:06+00:00",
+          "checked_at": "2026-12-10T05:03:57+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 713190208,
@@ -52,7 +52,7 @@
           "version": "6.3.39",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x64.exe",
-          "checked_at": "2026-12-10T04:18:40+00:00",
+          "checked_at": "2026-12-10T05:04:16+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734702400,
@@ -67,7 +67,7 @@
           "version": "6.3.39",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x86.exe",
-          "checked_at": "2026-12-10T04:18:40+00:00",
+          "checked_at": "2026-12-10T05:04:17+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 712140096,
@@ -95,7 +95,7 @@
           "version": "6.3.34",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x64.exe",
-          "checked_at": "2026-12-10T04:18:43+00:00",
+          "checked_at": "2026-12-10T05:04:18+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734529856,
@@ -110,7 +110,7 @@
           "version": "6.3.34",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x86.exe",
-          "checked_at": "2026-12-10T04:18:43+00:00",
+          "checked_at": "2026-12-10T05:04:18+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711977792,
@@ -138,7 +138,7 @@
           "version": "6.3.31",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x64.exe",
-          "checked_at": "2026-12-10T04:18:45+00:00",
+          "checked_at": "2026-12-10T05:04:19+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734407488,
@@ -153,7 +153,7 @@
           "version": "6.3.31",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x86.exe",
-          "checked_at": "2026-12-10T04:18:45+00:00",
+          "checked_at": "2026-12-10T05:04:19+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711919936,
@@ -177,7 +177,7 @@
           "version": "6.3.27",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x64.exe",
-          "checked_at": "2026-12-10T04:18:48+00:00",
+          "checked_at": "2026-12-10T05:04:20+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734306624,
@@ -192,7 +192,7 @@
           "version": "6.3.27",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x86.exe",
-          "checked_at": "2026-12-10T04:18:48+00:00",
+          "checked_at": "2026-12-10T05:04:21+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711752512,
@@ -216,7 +216,7 @@
           "version": "6.3.22",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x64.exe",
-          "checked_at": "2026-12-10T04:18:51+00:00",
+          "checked_at": "2026-12-10T05:04:22+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734168896,
@@ -231,7 +231,7 @@
           "version": "6.3.22",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x86.exe",
-          "checked_at": "2026-12-10T04:18:51+00:00",
+          "checked_at": "2026-12-10T05:04:22+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711978304,
@@ -255,7 +255,7 @@
           "version": "6.3.21",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x64.exe",
-          "checked_at": "2026-12-10T04:18:52+00:00",
+          "checked_at": "2026-12-10T05:04:22+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734362944,
@@ -270,7 +270,7 @@
           "version": "6.3.21",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x86.exe",
-          "checked_at": "2026-12-10T04:18:52+00:00",
+          "checked_at": "2026-12-10T05:04:22+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711779648,
@@ -294,7 +294,7 @@
           "version": "6.3.13",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x64.exe",
-          "checked_at": "2026-12-10T04:18:57+00:00",
+          "checked_at": "2026-12-10T05:04:25+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734315840,
@@ -309,7 +309,7 @@
           "version": "6.3.13",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x86.exe",
-          "checked_at": "2026-12-10T04:18:57+00:00",
+          "checked_at": "2026-12-10T05:04:25+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711749440,
@@ -333,7 +333,7 @@
           "version": "6.3.12",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x64.exe",
-          "checked_at": "2026-12-10T04:18:58+00:00",
+          "checked_at": "2026-12-10T05:04:25+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 734273856,
@@ -348,7 +348,7 @@
           "version": "6.3.12",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x86.exe",
-          "checked_at": "2026-12-10T04:18:58+00:00",
+          "checked_at": "2026-12-10T05:04:25+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 711790400,
@@ -372,7 +372,7 @@
           "version": "6.3.9",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x64.exe",
-          "checked_at": "2026-12-10T04:19:00+00:00",
+          "checked_at": "2026-12-10T05:04:26+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 688408384,
@@ -387,7 +387,7 @@
           "version": "6.3.9",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x86.exe",
-          "checked_at": "2026-12-10T04:19:00+00:00",
+          "checked_at": "2026-12-10T05:04:26+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 660740416,
@@ -411,7 +411,7 @@
           "version": "6.3.6",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x64.exe",
-          "checked_at": "2026-12-10T04:19:03+00:00",
+          "checked_at": "2026-12-10T05:04:27+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 699087680,
@@ -426,7 +426,7 @@
           "version": "6.3.6",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x86.exe",
-          "checked_at": "2026-12-10T04:19:03+00:00",
+          "checked_at": "2026-12-10T05:04:27+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 670668608,
@@ -450,7 +450,7 @@
           "version": "6.3.5",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x64.exe",
-          "checked_at": "2026-12-10T04:19:04+00:00",
+          "checked_at": "2026-12-10T05:04:28+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 699116864,
@@ -465,7 +465,7 @@
           "version": "6.3.5",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x86.exe",
-          "checked_at": "2026-12-10T04:19:04+00:00",
+          "checked_at": "2026-12-10T05:04:28+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 670579008,
@@ -489,7 +489,7 @@
           "version": "6.2.23",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x64.exe",
-          "checked_at": "2026-12-10T04:19:07+00:00",
+          "checked_at": "2026-12-10T05:04:50+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 631350080,
@@ -504,7 +504,7 @@
           "version": "6.2.23",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x86.exe",
-          "checked_at": "2026-12-10T04:19:07+00:00",
+          "checked_at": "2026-12-10T05:04:50+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 602620224,
@@ -525,6 +525,279 @@
       "published_at": "2026-07-29"
     },
     {
+      "version": "6.2.22",
+      "first_seen_at": "2026-12-10T05:04:50+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.22",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x64.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 631330112,
+          "last_modified": "Fri, 10 Jul 2026 11:18:11 GMT",
+          "etag": "\"651B76A4128A57675A8437C0FD29283A\"",
+          "content_range": "bytes 0-1/631330112",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.22",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x86.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 602597696,
+          "last_modified": "Fri, 10 Jul 2026 11:38:52 GMT",
+          "etag": "\"A2507EF13E782F5F376D224388898D31\"",
+          "content_range": "bytes 0-1/602597696",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.21",
+      "first_seen_at": "2026-12-10T05:04:50+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.21",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x64.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 631319360,
+          "last_modified": "Tue, 07 Jul 2026 04:12:33 GMT",
+          "etag": "\"4D7DBA2A59E4DF97938505DE6DF4EC05\"",
+          "content_range": "bytes 0-1/631319360",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.21",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x86.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 602577728,
+          "last_modified": "Wed, 01 Jul 2026 05:34:07 GMT",
+          "etag": "\"CA3FB8AB36E7F86266CEBB6ACE7C22A0\"",
+          "content_range": "bytes 0-1/602577728",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.20",
+      "first_seen_at": "2026-12-10T05:04:50+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.20",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x64.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 631311680,
+          "last_modified": "Tue, 30 Jun 2026 11:05:19 GMT",
+          "etag": "\"EA5A7BF37946F1FBDEBE9CAA87ED9208\"",
+          "content_range": "bytes 0-1/631311680",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.20",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x86.exe",
+          "checked_at": "2026-12-10T05:04:50+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 602548544,
+          "last_modified": "Tue, 30 Jun 2026 11:41:28 GMT",
+          "etag": "\"C560405E082046D65C9B0126DC37C98F\"",
+          "content_range": "bytes 0-1/602548544",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.18",
+      "first_seen_at": "2026-12-10T05:04:51+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.18",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x64.exe",
+          "checked_at": "2026-12-10T05:04:51+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 631176000,
+          "last_modified": "Wed, 24 Jun 2026 10:04:29 GMT",
+          "etag": "\"1BEBCEB0FB28452CED88C52E9080928B\"",
+          "content_range": "bytes 0-1/631176000",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.18",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x86.exe",
+          "checked_at": "2026-12-10T05:04:52+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 602534208,
+          "last_modified": "Wed, 24 Jun 2026 10:06:27 GMT",
+          "etag": "\"271347855CE7BE4388E9DB28346E803E\"",
+          "content_range": "bytes 0-1/602534208",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.14",
+      "first_seen_at": "2026-12-10T05:04:53+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.14",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x64.exe",
+          "checked_at": "2026-12-10T05:04:53+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 632130368,
+          "last_modified": "Mon, 08 Jun 2026 07:02:56 GMT",
+          "etag": "\"C6ADE8E4E33F09B92FBC0056E1E2F42A\"",
+          "content_range": "bytes 0-1/632130368",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.14",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x86.exe",
+          "checked_at": "2026-12-10T05:04:53+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 603444544,
+          "last_modified": "Mon, 08 Jun 2026 06:56:48 GMT",
+          "etag": "\"4FA2F3E6271D5F482A5A2541F3B84E98\"",
+          "content_range": "bytes 0-1/603444544",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.13",
+      "first_seen_at": "2026-12-10T05:04:53+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.13",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x64.exe",
+          "checked_at": "2026-12-10T05:04:53+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 632103232,
+          "last_modified": "Thu, 04 Jun 2026 07:57:34 GMT",
+          "etag": "\"9EA846D2FB03CF12BF34E1B8BA180FE6\"",
+          "content_range": "bytes 0-1/632103232",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.13",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x86.exe",
+          "checked_at": "2026-12-10T05:04:53+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 603426624,
+          "last_modified": "Thu, 04 Jun 2026 06:52:33 GMT",
+          "etag": "\"108203182229D9F1D5301B24DA122FA6\"",
+          "content_range": "bytes 0-1/603426624",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.0.33",
+      "first_seen_at": "2026-12-10T05:05:40+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.33",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x64.exe",
+          "checked_at": "2026-12-10T05:05:40+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 681292096,
+          "last_modified": "Wed, 20 May 2026 02:53:06 GMT",
+          "etag": "\"3B86B7F8B5F3C6F98D3533A7D371BE8F\"",
+          "content_range": "bytes 0-1/681292096",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.33",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x86.exe",
+          "checked_at": "2026-12-10T05:05:40+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 653402432,
+          "last_modified": "Wed, 20 May 2026 03:35:56 GMT",
+          "etag": "\"D8101946F20F54DB7ACF7DFDD8234537\"",
+          "content_range": "bytes 0-1/653402432",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
       "version": "6.0.30",
       "first_seen_at": "2026-12-10T04:17:08+00:00",
       "assets": {
@@ -532,7 +805,7 @@
           "version": "6.0.30",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x64.exe",
-          "checked_at": "2026-12-10T04:19:08+00:00",
+          "checked_at": "2026-12-10T05:05:41+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 682084160,
@@ -547,7 +820,7 @@
           "version": "6.0.30",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x86.exe",
-          "checked_at": "2026-12-10T04:19:08+00:00",
+          "checked_at": "2026-12-10T05:05:41+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 653727552,
@@ -566,6 +839,162 @@
       "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看6.0版本的新变化吧：\n新功能\n1. AI搭建流程：聊聊天，AI生成自动化流程\n2. AI辅助定位：为元素加入理解力\n3. AI工作流指令：每个流程都能融入AI超级引擎\n4. AI录屏生成需求文档：让需求，真正被看见\n5. 焕新UI（包含暗黑模式）：不仅好看，更多关怀\n优化\n1. 优化Web 正则、通配速度\n2. 支持android14及以上版本捕获元素\n3. 修复“发送文件到手机”指令运行偶现报错OSError:Errno subprocess\n4. 修复\"if手机包含\"指令，无法使用动态元素问题\n5. 修复手机U2连接模式，获取元素坐标不正确问题\n6. 支持捕获金蝶EAS表格\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article\n[提示版本号]\n6.0.30",
       "changelog_source": "https://www.yingdao.com/version/",
       "published_at": "2026-04-14"
+    },
+    {
+      "version": "6.0.29",
+      "first_seen_at": "2026-12-10T05:05:41+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.29",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x64.exe",
+          "checked_at": "2026-12-10T05:05:41+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 682050880,
+          "last_modified": "Tue, 24 Mar 2026 13:43:28 GMT",
+          "etag": "\"06E1C37598BE0B0DC326DF6322A2C94A\"",
+          "content_range": "bytes 0-1/682050880",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.29",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x86.exe",
+          "checked_at": "2026-12-10T05:05:41+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 653730112,
+          "last_modified": "Tue, 24 Mar 2026 13:43:27 GMT",
+          "etag": "\"3AAB2432E207CCBDA86BAF74420A7AA9\"",
+          "content_range": "bytes 0-1/653730112",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.0.25",
+      "first_seen_at": "2026-12-10T05:05:43+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.25",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x64.exe",
+          "checked_at": "2026-12-10T05:05:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 672684352,
+          "last_modified": "Wed, 11 Mar 2026 07:54:28 GMT",
+          "etag": "\"9CD3A946503734F43B7B6EE13D51DB92\"",
+          "content_range": "bytes 0-1/672684352",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.25",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x86.exe",
+          "checked_at": "2026-12-10T05:05:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 643793728,
+          "last_modified": "Wed, 11 Mar 2026 07:54:27 GMT",
+          "etag": "\"A07ADBB34B3DAF14D7521F45643422AF\"",
+          "content_range": "bytes 0-1/643793728",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.0.23",
+      "first_seen_at": "2026-12-10T05:05:43+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.23",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x64.exe",
+          "checked_at": "2026-12-10T05:05:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 672677696,
+          "last_modified": "Tue, 10 Mar 2026 08:05:23 GMT",
+          "etag": "\"1ABF4ED272FD6158F46F3BD8DC52937E\"",
+          "content_range": "bytes 0-1/672677696",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.23",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x86.exe",
+          "checked_at": "2026-12-10T05:05:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 643769152,
+          "last_modified": "Tue, 10 Mar 2026 08:05:23 GMT",
+          "etag": "\"946D0F63DE2B5B6B2F2B82DCA9D2D653\"",
+          "content_range": "bytes 0-1/643769152",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.0.14",
+      "first_seen_at": "2026-12-10T05:05:46+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.14",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x64.exe",
+          "checked_at": "2026-12-10T05:05:46+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 672201536,
+          "last_modified": "Wed, 04 Mar 2026 02:15:29 GMT",
+          "etag": "\"7F81A272CEF80C6650B44198CC9765B1\"",
+          "content_range": "bytes 0-1/672201536",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.14",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x86.exe",
+          "checked_at": "2026-12-10T05:05:46+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 643818304,
+          "last_modified": "Wed, 04 Mar 2026 02:15:28 GMT",
+          "etag": "\"475390DEF82807B4B37A663879F14D6C\"",
+          "content_range": "bytes 0-1/643818304",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
     },
     {
       "version": "5.23.33",
@@ -607,7 +1036,7 @@
       ]
     }
   ],
-  "checked_at": "2026-12-10T05:12:28+00:00",
+  "checked_at": "2026-12-10T05:15:44+00:00",
   "bases": {
     "x64": "6.4.14",
     "x86": "6.4.14"
@@ -633,5 +1062,45 @@
     "new_assets": 0,
     "pending_retries": 2,
     "warnings": []
+  },
+  "history_scan": {
+    "started_at": "2026-12-10T05:03:57+00:00",
+    "checked_at": "2026-12-10T05:05:54+00:00",
+    "lower_bound": "1.0.0",
+    "upper_bound": "6.4.14",
+    "max_minor": 99,
+    "max_patch": 99,
+    "architectures": [
+      "x64",
+      "x86"
+    ],
+    "candidate_versions": 415,
+    "installer_links": 830,
+    "counts": {
+      "available": 50,
+      "not_found": 780,
+      "error": 0
+    },
+    "complete": false,
+    "shards": [
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 6,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:05:54+00:00",
+        "candidate_versions": 415,
+        "installer_links": 830,
+        "counts": {
+          "available": 50,
+          "not_found": 780,
+          "error": 0
+        },
+        "complete": true
+      }
+    ]
   }
 }

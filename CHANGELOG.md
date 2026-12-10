@@ -1,6 +1,6 @@
 # 已收录的全部版本
 
-[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-10 13:12（北京时间）
+[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-10 13:15（北京时间）
 
 ## 6.4.14
 
@@ -200,6 +200,83 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 6.2.13
 ```
 
+## 6.2.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x64.exe)
+- Windows x86：[下载 · 574.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.2.21
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x64.exe)
+- Windows x86：[下载 · 574.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.2.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x64.exe)
+- Windows x86：[下载 · 574.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.2.18
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 601.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x64.exe)
+- Windows x86：[下载 · 574.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.2.14
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 602.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x64.exe)
+- Windows x86：[下载 · 575.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.2.13
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+
+- Windows x64：[下载 · 602.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x64.exe)
+- Windows x86：[下载 · 575.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.0.33
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+
+- Windows x64：[下载 · 649.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x64.exe)
+- Windows x86：[下载 · 623.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
 ## 6.0.30
 
 官方发布日期：2026-04-14 · 首次收录：2026-12-10 12:17（北京时间）
@@ -227,6 +304,50 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article
 [提示版本号]
 6.0.30
+```
+
+## 6.0.29
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+
+- Windows x64：[下载 · 650.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x64.exe)
+- Windows x86：[下载 · 623.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.0.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+
+- Windows x64：[下载 · 641.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x64.exe)
+- Windows x86：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.0.23
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+
+- Windows x64：[下载 · 641.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x64.exe)
+- Windows x86：[下载 · 613.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 6.0.14
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+
+- Windows x64：[下载 · 641.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x64.exe)
+- Windows x86：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x86.exe)
+
+```text
+该版本暂无公开更新说明。
 ```
 
 ## 5.23.33
