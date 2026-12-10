@@ -26,6 +26,18 @@ def result(version="6.4.20", arch="x64", status="available"):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_minimum_version_filters_official_notes_seeds_backfill_and_pending(self):
+        cfg, saved, records = config(), state(), {}
+        cfg.update({"minimum_version": "5.0.0", "seed_versions": ["4.99.99", "5.0.0"],
+                    "backfill_ranges": [{"major": 4, "minor": 99, "start_patch": 98, "end_patch": 99}]})
+        saved["pending"]["4.9.0/x86"] = {"version": "4.9.0", "architecture": "x86"}
+        official = merge_official_notes(records, [{"clientVersion": "4.99.99"}, {"clientVersion": "5.0.0"}],
+                                        "2026-12-10T00:00:00+00:00", Version.parse("5.0.0"))
+        self.assertEqual(official, {"5.0.0"})
+        plan = build_plan(cfg, saved, records, official, True, datetime(2026, 12, 10, tzinfo=timezone.utc))
+        self.assertIn(Version.parse("5.0.0"), plan)
+        self.assertTrue(all(version >= Version.parse("5.0.0") for version in plan))
+
     def test_range_descends_numerically_and_covers_minor_transition(self):
         versions = candidate_versions(Version.parse("6.4.14"), 1, 99)
         self.assertEqual(len(versions), 100)
@@ -76,6 +88,9 @@ class RendererTests(unittest.TestCase):
         self.assertNotIn("[6.4.15]", markdown)
         self.assertIn("id=\"v6-4-14\"", version_rows(catalog["versions"]))
         self.assertIn("暂无公开更新说明", markdown)
+        self.assertNotIn("历史补扫：", markdown)
+        self.assertNotIn("## 自动检测方式", markdown)
+        self.assertNotIn("## 本地运行", markdown)
 
     def test_notes_escape_html_and_downloads_are_direct(self):
         records, saved = {}, state()

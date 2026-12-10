@@ -39,6 +39,8 @@ def scan_major(root: Path, major: int, restart: bool = False, client=None) -> di
     state = json.loads((root / ".state/probe.json").read_text(encoding="utf-8"))
     settings = config["history_scan"]
     upper = upper_bound(config, state)
+    if not settings["start_major"] <= major <= upper.major:
+        raise ValueError(f"Major version {major} is outside the configured history range")
     path = root / f".state/history/{major}.json"
     signature = {"download_base_url": config["download_base_url"], "major": major,
                  "max_minor": settings["max_minor"], "max_patch": settings["max_patch"]}
@@ -106,18 +108,27 @@ def merge_history(root: Path, directory: Path) -> dict:
     catalog_path, state_path = root / "data/versions.json", root / ".state/probe.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     state = json.loads(state_path.read_text(encoding="utf-8"))
-    records = {record["version"]: record for record in catalog["versions"]}
+    minimum = Version.parse(config.get("minimum_version", f"{config['history_scan']['start_major']}.0.0"))
+    records = {record["version"]: record for record in catalog["versions"]
+               if Version.parse(record["version"]) >= minimum}
+    state["pending"] = {key: item for key, item in state.get("pending", {}).items()
+                        if Version.parse(item["version"]) >= minimum}
     for path in sorted(directory.glob("*.json")):
         shard = json.loads(path.read_text(encoding="utf-8"))
         if shard.get("schema_version") != 1 or "signature" not in shard:
             raise ValueError(f"Invalid historical scan shard: {path.name}")
         major = shard["signature"]["major"]
+        if major < minimum.major:
+            continue
         atomic_json(root / f".state/history/{major}.json", shard)
         for result in [*shard["available"].values(), *shard["errors"].values()]:
+            if Version.parse(result["version"]) < minimum:
+                continue
             existing = records.get(result["version"], {}).get("assets", {}).get(result["architecture"], {})
             if existing.get("checked_at", "") <= result["checked_at"]:
                 merge_probe(records, state, result)
     shards = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((root / ".state/history").glob("*.json"))]
+    shards = [shard for shard in shards if shard["signature"]["major"] >= minimum.major]
     upper = max(Version.parse(shard["upper_bound"]) for shard in shards)
     expected = set(range(config["history_scan"]["start_major"], upper.major + 1))
     present = {shard["signature"]["major"] for shard in shards}
@@ -136,7 +147,8 @@ def merge_history(root: Path, directory: Path) -> dict:
         "remaining_links": planned_versions * len(ARCHITECTURES) - checked_links,
         "counts": {status: sum(shard["counts"][status] for shard in shards)
                    for status in ("available", "not_found", "error")},
-        "complete": expected <= present and all(shard["complete"] for shard in shards),
+        "complete": (expected <= present and all(shard["complete"] for shard in shards)
+                     and checked_links == planned_versions * len(ARCHITECTURES)),
         "shards": [{key: shard[key] for key in ("signature", "upper_bound", "checked_at", "candidate_versions",
                                                 "installer_links", "counts", "complete")} for shard in shards],
     }

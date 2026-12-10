@@ -1,6 +1,6 @@
 # 已收录的全部版本
 
-[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-10 13:43（北京时间）
+[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-10 14:11（北京时间）
 
 ## 6.4.14
 
@@ -350,12 +350,1145 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 该版本暂无公开更新说明。
 ```
 
+## 5.32.44
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.44-x64.exe)
+- Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.44-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.41
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.41-x64.exe)
+- Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.41-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.40
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.40-x64.exe)
+- Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.40-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.37
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.37-x64.exe)
+- Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.37-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.29
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.29-x64.exe)
+- Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.29-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.25-x64.exe)
+- Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.32.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+
+- Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.22-x64.exe)
+- Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.34
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:46（北京时间）
+
+- Windows x64：[下载 · 613.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.34-x64.exe)
+- Windows x86：[下载 · 585.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.34-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.33
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:46（北京时间）
+
+- Windows x64：[下载 · 613.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.33-x64.exe)
+- Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.28
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.28-x64.exe)
+- Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.28-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.23
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.23-x64.exe)
+- Windows x86：[下载 · 585.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.23-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.21
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.21-x64.exe)
+- Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.21-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.17
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.17-x64.exe)
+- Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.17-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.31.16
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.16-x64.exe)
+- Windows x86：[下载 · 585.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.16-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.30.37
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 609.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.37-x64.exe)
+- Windows x86：[下载 · 581.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.37-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.30.36
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 609.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.36-x64.exe)
+- Windows x86：[下载 · 581.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.36-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.30.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 609.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.32-x64.exe)
+- Windows x86：[下载 · 582.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.30.26
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x64.exe)
+- Windows x86：[下载 · 577.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.30.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.20-x64.exe)
+- Windows x86：[下载 · 577.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：暂未发现
+- Windows x86：[下载 · 575.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 643.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.30-x64.exe)
+- Windows x86：[下载 · 615.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.27
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 603.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.27-x64.exe)
+- Windows x86：[下载 · 575.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.27-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 643.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.25-x64.exe)
+- Windows x86：[下载 · 615.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.24
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.24-x64.exe)
+- Windows x86：[下载 · 576.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.24-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.23
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.23-x64.exe)
+- Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.23-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.22-x64.exe)
+- Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.20-x64.exe)
+- Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.19
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 603.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.19-x64.exe)
+- Windows x86：[下载 · 576.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.19-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.29.14
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+
+- Windows x64：[下载 · 603.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.14-x64.exe)
+- Windows x86：[下载 · 576.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.14-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.38
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.38-x64.exe)
+- Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.38-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.34
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.34-x64.exe)
+- Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.34-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.32-x64.exe)
+- Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.30-x64.exe)
+- Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.29
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.29-x64.exe)
+- Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.29-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.26
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.26-x64.exe)
+- Windows x86：[下载 · 570.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.26-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.24
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.24-x64.exe)
+- Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.24-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.28.21
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 597.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.21-x64.exe)
+- Windows x86：[下载 · 569.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.21-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.27.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+
+- Windows x64：[下载 · 596.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.30-x64.exe)
+- Windows x86：[下载 · 569.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.27.27
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:50（北京时间）
+
+- Windows x64：[下载 · 596.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.27-x64.exe)
+- Windows x86：[下载 · 569.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.27-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.27.26
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:50（北京时间）
+
+- Windows x64：[下载 · 596.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.26-x64.exe)
+- Windows x86：[下载 · 569.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.26-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.26.34
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+
+- Windows x64：[下载 · 596.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.34-x64.exe)
+- Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.34-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.26.24
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+
+- Windows x64：[下载 · 596.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.24-x64.exe)
+- Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.24-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.26.18
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+
+- Windows x64：[下载 · 596.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.18-x64.exe)
+- Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.18-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.52
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+
+- Windows x64：[下载 · 596.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.52-x64.exe)
+- Windows x86：[下载 · 568.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.52-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.48
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 595.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.48-x64.exe)
+- Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.48-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.47
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 595.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.47-x64.exe)
+- Windows x86：[下载 · 567.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.47-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.38
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 595.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.38-x64.exe)
+- Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.38-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.36
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 595.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x64.exe)
+- Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.25.34
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 595.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.34-x64.exe)
+- Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.34-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.24.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 575.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.25-x64.exe)
+- Windows x86：[下载 · 549.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.24.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+
+- Windows x64：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.20-x64.exe)
+- Windows x86：[下载 · 550.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
 ## 5.23.33
 
 官方发布日期：未公开 · 首次收录：2026-12-10 12:19（北京时间）
 
 - Windows x64：[下载 · 536.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x64.exe)
 - Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.23.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+
+- Windows x64：[下载 · 536.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.32-x64.exe)
+- Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.23.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+
+- Windows x64：[下载 · 536.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.30-x64.exe)
+- Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.23.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+
+- Windows x64：[下载 · 536.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.22-x64.exe)
+- Windows x86：[下载 · 513.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.22.66
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+
+- Windows x64：[下载 · 529.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.66-x64.exe)
+- Windows x86：[下载 · 507.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.66-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.22.36
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+
+- Windows x64：[下载 · 528.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.36-x64.exe)
+- Windows x86：[下载 · 505.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.36-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.21.27
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+
+- Windows x64：[下载 · 414.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.27-x64.exe)
+- Windows x86：[下载 · 397.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.27-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.21.17
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+
+- Windows x64：[下载 · 414.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.17-x64.exe)
+- Windows x86：[下载 · 397.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.17-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.20.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+
+- Windows x64：[下载 · 412.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.22-x64.exe)
+- Windows x86：[下载 · 395.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.20.14
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+
+- Windows x64：[下载 · 409.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.14-x64.exe)
+- Windows x86：[下载 · 392.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.14-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.20.12
+
+官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+
+- Windows x64：[下载 · 409.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.12-x64.exe)
+- Windows x86：[下载 · 392.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.12-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.19.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.19.22-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.19.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.18.45
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.45-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.45-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.18.41
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.41-x64.exe)
+- Windows x86：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.41-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.18.33
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.33-x64.exe)
+- Windows x86：[下载 · 391.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.17.55
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.55-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.55-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.17.53
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.53-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.53-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.17.41
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.41-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.41-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.17.36
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+
+- Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.36-x64.exe)
+- Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.36-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.17.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 409.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.20-x64.exe)
+- Windows x86：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.16.50
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 409.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.50-x64.exe)
+- Windows x86：[下载 · 392.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.50-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.16.48
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 409.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.48-x64.exe)
+- Windows x86：[下载 · 392.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.48-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.16.44
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.44-x64.exe)
+- Windows x86：[下载 · 391.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.44-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.16.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.25-x64.exe)
+- Windows x86：[下载 · 391.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.52
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.52-x64.exe)
+- Windows x86：[下载 · 390.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.52-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.50
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.50-x64.exe)
+- Windows x86：[下载 · 390.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.50-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.47
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 353.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.47-x64.exe)
+- Windows x86：[下载 · 390.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.47-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.40
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.40-x64.exe)
+- Windows x86：[下载 · 390.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.40-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.39
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.39-x64.exe)
+- Windows x86：[下载 · 390.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.39-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.32-x64.exe)
+- Windows x86：[下载 · 390.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.30-x64.exe)
+- Windows x86：[下载 · 390.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.15.27
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+
+- Windows x64：[下载 · 408.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.27-x64.exe)
+- Windows x86：[下载 · 391.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.27-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.39
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 389.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.39-x64.exe)
+- Windows x86：[下载 · 372.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.39-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.38
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 389.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.38-x64.exe)
+- Windows x86：[下载 · 372.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.38-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.30
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 389.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.30-x64.exe)
+- Windows x86：[下载 · 372.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.30-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 388.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.25-x64.exe)
+- Windows x86：[下载 · 372.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.22
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 390.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.22-x64.exe)
+- Windows x86：[下载 · 373.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.14.18
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 316.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.18-x64.exe)
+- Windows x86：[下载 · 299.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.18-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.13.33
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.33-x64.exe)
+- Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.13.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.32-x64.exe)
+- Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.13.31
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.31-x64.exe)
+- Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.31-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.13.28
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+
+- Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.28-x64.exe)
+- Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.28-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.12.31
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 394.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.31-x64.exe)
+- Windows x86：[下载 · 376.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.31-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.12.26
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 390.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.26-x64.exe)
+- Windows x86：[下载 · 373.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.26-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.12.23
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.23-x64.exe)
+- Windows x86：[下载 · 374.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.23-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.11.33
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 387.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.33-x64.exe)
+- Windows x86：[下载 · 370.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.33-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.11.32
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 387.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.32-x64.exe)
+- Windows x86：[下载 · 370.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.32-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.11.25
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 387.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.25-x64.exe)
+- Windows x86：[下载 · 370.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.25-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.11.24
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 387.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.24-x64.exe)
+- Windows x86：[下载 · 370.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.24-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.10.36
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+
+- Windows x64：[下载 · 420.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.36-x64.exe)
+- Windows x86：[下载 · 403.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.36-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.10.20
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+
+- Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.20-x64.exe)
+- Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.20-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.10.18
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+
+- Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.18-x64.exe)
+- Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.18-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
+
+## 5.10.15
+
+官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+
+- Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.15-x64.exe)
+- Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.15-x86.exe)
 
 ```text
 该版本暂无公开更新说明。

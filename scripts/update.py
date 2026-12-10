@@ -53,12 +53,15 @@ def plain_text(value: str) -> str:
     return "\n".join(line for index, line in enumerate(lines) if line or (index and lines[index - 1])).strip()
 
 
-def merge_official_notes(records: dict, rows: list[dict], timestamp: str) -> set[str]:
+def merge_official_notes(records: dict, rows: list[dict], timestamp: str,
+                         minimum: Version = Version(0, 0, 0)) -> set[str]:
     versions = set()
     for row in rows:
         try:
             version = str(Version.parse(str(row.get("clientVersion", ""))))
         except ValueError:
+            continue
+        if Version.parse(version) < minimum:
             continue
         if row.get("clientType") not in (None, "rpa-win"):
             continue
@@ -108,8 +111,10 @@ def build_plan(config: dict, state: dict, records: dict, official_versions: set[
                 version = Version(window["major"], window["minor"], patch)
                 pairs.update((version, arch) for arch in ARCHITECTURES)
     plan = {}
+    minimum = Version.parse(config.get("minimum_version", "0.0.0"))
     for version, arch in sorted(pairs, key=lambda pair: (pair[0], pair[1]), reverse=True):
-        plan.setdefault(version, []).append(arch)
+        if version >= minimum:
+            plan.setdefault(version, []).append(arch)
     for arches in plan.values():
         arches.sort(key=ARCHITECTURES.index)
     return plan
@@ -146,7 +151,13 @@ def update(root: Path, backfill: bool = False, render_only: bool = False) -> dic
     state_path = root / ".state/probe.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {
         "schema_version": 1, "bases": {arch: config["initial_version"] for arch in ARCHITECTURES}, "pending": {}}
+    minimum = Version.parse(config.get("minimum_version", "0.0.0"))
+    catalog["versions"] = [record for record in catalog["versions"] if Version.parse(record["version"]) >= minimum]
+    state["pending"] = {key: item for key, item in state.get("pending", {}).items()
+                        if Version.parse(item["version"]) >= minimum}
     if render_only:
+        atomic_json(catalog_path, catalog)
+        atomic_json(state_path, state)
         render_all(root, catalog, config)
         return catalog
 
@@ -161,7 +172,7 @@ def update(root: Path, backfill: bool = False, render_only: bool = False) -> dic
             official = json.load(response)
         if official.get("code") != 200 or not isinstance(official.get("data"), list):
             raise ValueError("Official version list returned an unexpected response")
-        official_versions = merge_official_notes(records, official["data"], timestamp)
+        official_versions = merge_official_notes(records, official["data"], timestamp, minimum)
     except Exception as error:
         warnings.append(f"Official release notes could not be refreshed: {error}")
 

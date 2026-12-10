@@ -46,6 +46,7 @@
 
   function openHash() {
     const target = window.location.hash;
+    if (target === "#scan-record") document.getElementById("scan-record").open = true;
     document.querySelectorAll("[data-section]").forEach(link => {
       const active = link.dataset.section === (target === "#scan-record" ? "scan-record" : "catalog");
       link.classList.toggle("active", active);

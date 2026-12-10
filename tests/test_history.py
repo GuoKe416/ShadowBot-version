@@ -76,3 +76,22 @@ class HistoryTests(unittest.TestCase):
                 atomic_json(root / "data/versions.json", newer)
                 merged = merge_history(root, root / ".state/history")
                 self.assertEqual(merged["versions"][0]["assets"]["x64"]["size_bytes"], 2000)
+                # Shrinking the supported range must exclude old catalog entries and
+                # checkpoints even if an older workflow artifact contains them.
+                cfg["minimum_version"] = "2.0.0"
+                cfg["history_scan"]["start_major"] = 2
+                atomic_json(root / "config.json", cfg)
+                merged["versions"].append({"version": "1.0.0", "assets": {}})
+                atomic_json(root / "data/versions.json", merged)
+                saved_state = json.loads((root / ".state/probe.json").read_text(encoding="utf-8"))
+                saved_state["pending"]["1.0.0/x86"] = {"version": "1.0.0", "architecture": "x86"}
+                atomic_json(root / ".state/probe.json", saved_state)
+                filtered = merge_history(root, root / ".state/history")
+                self.assertEqual([row["version"] for row in filtered["versions"]], ["2.0.1"])
+                self.assertEqual(filtered["history_scan"]["lower_bound"], "2.0.0")
+                self.assertEqual(filtered["history_scan"]["installer_links"], 4)
+                self.assertEqual(filtered["history_scan"]["checked_links"], 4)
+                self.assertTrue(filtered["history_scan"]["complete"])
+                self.assertEqual(json.loads((root / ".state/probe.json").read_text(encoding="utf-8"))["pending"], {})
+                with self.assertRaises(ValueError):
+                    scan_major(root, 1, client=client)
