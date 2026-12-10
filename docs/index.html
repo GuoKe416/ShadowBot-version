@@ -12,10 +12,11 @@
   <script src="assets/ocean.js" type="module"></script>
 </head>
 <body class="coral-admin">
+  <div id="ascii-ocean" class="ocean-background" aria-hidden="true" inert></div>
   <a class="skip-link" href="#catalog">跳到版本目录</a>
   <header class="topbar"><div class="topbar-inner">
     <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5" stroke-linejoin="round"/></svg></span>ShadowBot<span class="brand-caption">版本档案</span></a>
-    <div class="topbar-actions"><label class="theme-control"><span class="sr-only">外观主题</span><select id="theme-select" aria-label="外观主题"><option value="system">跟随系统</option><option value="light">浅色外观</option><option value="dark">深色外观</option></select></label><a class="topbar-github" href="https://github.com/GuoKe416/ShadowBot-version" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+    <div class="topbar-actions"><button id="ocean-pause" class="ocean-toggle" type="button" aria-controls="ascii-ocean" aria-pressed="false" aria-label="暂停背景动效" title="暂停背景动效" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path class="ocean-pause-icon" d="M7 5v10M13 5v10" stroke-linecap="round"/><path class="ocean-play-icon" d="m7 5 8 5-8 5V5Z" stroke-linejoin="round"/></svg></button><label class="theme-control"><span class="sr-only">外观主题</span><select id="theme-select" aria-label="外观主题"><option value="system">跟随系统</option><option value="light">浅色外观</option><option value="dark">深色外观</option></select></label><a class="topbar-github" href="https://github.com/GuoKe416/ShadowBot-version" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
   </div></header>
 
   <main class="main-content">
@@ -1262,12 +1263,6 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&amp;tag=%E
       <div id="empty-state" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">⌕</span><h3>没有匹配的版本</h3><p>换个版本号或调整筛选条件试试。</p><button id="clear-filters" class="button secondary" type="button">清除筛选</button></div>
       <div class="pagination"><div class="pagination-info"><span id="result-count" aria-live="polite">共 129 个版本</span><label class="page-size"><select id="page-size" aria-label="每页条数"><option value="20">20 条 / 页</option><option value="50">50 条 / 页</option><option value="100">100 条 / 页</option></select></label></div><div class="page-controls"><button id="previous-page" class="icon-button" type="button" aria-label="上一页" title="上一页">‹</button><span id="page-position" aria-live="polite">1 / 1</span><button id="next-page" class="icon-button" type="button" aria-label="下一页" title="下一页">›</button></div></div>
       <noscript><p class="notice">浏览器未启用 JavaScript，全部版本及更新日志已直接展开。筛选和分页需要 JavaScript。</p></noscript>
-    </section>
-
-    <section class="ocean-panel" aria-labelledby="ocean-title">
-      <div class="ocean-heading"><div><h2 id="ocean-title">字符鲨鱼与鱼群<span aria-hidden="true">≈</span></h2><p id="ocean-hint">移动指针，或轻点水面。</p></div><button id="ocean-pause" class="ocean-pause" type="button" aria-controls="ascii-ocean" aria-pressed="false" hidden>暂停动效</button></div>
-      <div id="ascii-ocean" class="ocean-canvas"><p class="ocean-placeholder">一片安静的字符海洋，鱼群正在游来。<noscript>启用 JavaScript 后可查看。</noscript></p></div>
-      <a class="ocean-credit" href="https://leibox.pantoria.cn/docs/animations/ascii-sharks" target="_blank" rel="noopener noreferrer" aria-label="查看 LeiBox 字符鲨鱼与鱼群组件">ASCII OCEAN <span>·</span> LEIBOX ↗</a>
     </section>
 
     <footer class="page-footer"><p>项目由 <a href="https://www.yingdao.com/community/userCenter?userUuid=687223449269694466" target="_blank" rel="noopener noreferrer">GuoKe</a> 维护 · 安装包由影刀官方提供</p><nav aria-label="项目资源"><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官方更新日志 ↗</a><a href="versions.json">JSON 数据 ↗</a><a href="https://github.com/GuoKe416/ShadowBot-version" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.yingdao.com/community/userCenter?userUuid=687223449269694466" target="_blank" rel="noopener noreferrer">开发者主页 ↗</a></nav></footer>
