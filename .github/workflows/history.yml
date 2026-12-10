@@ -1,0 +1,98 @@
+name: Scan historical versions
+
+on:
+  workflow_dispatch:
+    inputs:
+      restart:
+        description: Recheck completed links instead of resuming saved checkpoints
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shadowbot-history
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    name: Historical scan ${{ matrix.major }}.x (x64 + x86)
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        major: [6, 5, 4, 3, 2, 1]
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Probe historical official URLs
+        env:
+          RESTART: ${{ inputs.restart }}
+          MAJOR: ${{ matrix.major }}
+        run: |
+          if [ "$RESTART" = "true" ]; then
+            python -B scripts/history.py --major "$MAJOR" --restart
+          else
+            python -B scripts/history.py --major "$MAJOR"
+          fi
+      - name: Preserve scan checkpoint
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: history-${{ matrix.major }}
+          path: .state/history/${{ matrix.major }}.json
+          include-hidden-files: true
+          retention-days: 30
+
+  publish:
+    needs: scan
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    concurrency:
+      group: shadowbot-version-catalog
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: history-*
+          merge-multiple: true
+          path: history-results
+      - name: Merge metadata and render current website
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B scripts/history.py --merge history-results
+          rm -r history-results
+      - name: Commit historical catalog and resume checkpoints
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md CHANGELOG.md data docs .state
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: merge historical ShadowBot scan'
+            git push
+          fi
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

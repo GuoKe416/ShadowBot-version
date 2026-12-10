@@ -9,5 +9,13 @@
   "requests_per_second": 4,
   "metadata_refresh_hours": 24,
   "seed_versions": ["6.3.9", "5.23.33"],
-  "backfill_ranges": [{"major": 6, "minor": 3, "start_patch": 0, "end_patch": 99}]
+  "backfill_ranges": [{"major": 6, "minor": 3, "start_patch": 0, "end_patch": 99}],
+  "history_scan": {
+    "start_major": 1,
+    "max_minor": 99,
+    "max_patch": 99,
+    "requests_per_second_per_shard": 8,
+    "workers_per_shard": 12,
+    "checkpoint_links": 100
+  }
 }
