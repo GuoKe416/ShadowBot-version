@@ -7,7 +7,7 @@ import unittest
 
 from scripts.probe import ProbeClient, Version, candidate_versions
 from scripts.update import build_plan, merge_official_notes, merge_probe
-from scripts.render import readme, version_rows, format_size
+from scripts.render import readme, version_rows, format_size, file_modified, file_time
 
 
 def state():
@@ -77,6 +77,28 @@ class DiscoveryTests(unittest.TestCase):
 
 
 class RendererTests(unittest.TestCase):
+    def test_file_time_uses_newest_available_http_last_modified_in_china_timezone(self):
+        record = {"version": "6.4.14", "published_at": "2026-12-08", "assets": {
+            "x64": {"status": "available", "last_modified": "Thu, 19 Nov 2026 04:00:23 GMT", "url": "https://example.com/x64.exe"},
+            "x86": {"status": "available", "last_modified": "Wed, 18 Nov 2026 23:44:18 GMT", "url": "https://example.com/x86.exe"},
+            "other": {"status": "error", "last_modified": "Thu, 10 Dec 2026 04:00:23 GMT"}}}
+        self.assertEqual(file_time(record), "2026-11-19 12:00")
+        page = version_rows([record])
+        self.assertIn('datetime="2026-11-19T12:00:23+08:00"', page)
+        self.assertNotIn("2026-12-08", page)
+        self.assertNotIn("官方发布日期", page)
+        self.assertNotIn("首次收录", page)
+        record["assets"]["x86"]["last_modified"] = "Thu, 19 Nov 2026 05:00:00 GMT"
+        self.assertEqual(file_time(record), "2026-11-19 13:00")
+
+    def test_missing_or_invalid_file_time_never_falls_back_to_discovery_or_publish_date(self):
+        for value in (None, "invalid", "Wed, 18 Nov 2026 23:44:18", ""):
+            record = {"version": "6.4.14", "published_at": "2026-12-08", "first_seen_at": "2026-12-10T00:00:00+00:00",
+                      "assets": {"x64": {"status": "available", "url": "https://example.com/x64.exe", "last_modified": value}}}
+            self.assertIsNone(file_modified(record))
+            self.assertEqual(file_time(record), "时间未提供")
+            self.assertNotIn("<time", version_rows([record]))
+
     def test_readme_only_shows_five_rows_and_website_keeps_all(self):
         records, saved = {}, state()
         for patch in range(20, 13, -1):

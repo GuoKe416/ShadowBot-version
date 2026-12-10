@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 import html
 import json
 from pathlib import Path
@@ -42,6 +43,26 @@ def available(record: dict, arch: str) -> bool:
     return record.get("assets", {}).get(arch, {}).get("status") == "available"
 
 
+def file_modified(record: dict) -> datetime | None:
+    """Use the newest valid Last-Modified among this version's available files."""
+    dates = []
+    for asset in record.get("assets", {}).values():
+        if asset.get("status") != "available" or not asset.get("last_modified"):
+            continue
+        try:
+            date = parsedate_to_datetime(asset["last_modified"])
+            if date.tzinfo is not None:
+                dates.append(date.astimezone(CHINA))
+        except (TypeError, ValueError, OverflowError):
+            continue
+    return max(dates) if dates else None
+
+
+def file_time(record: dict) -> str:
+    date = file_modified(record)
+    return date.strftime("%Y-%m-%d %H:%M") if date else "时间未提供"
+
+
 def summary(record: dict) -> str:
     notes = record.get("changelog", "")
     if not notes:
@@ -61,11 +82,11 @@ def markdown_asset(record: dict, arch: str) -> str:
 def html_asset(record: dict, arch: str) -> str:
     asset = record.get("assets", {}).get(arch, {})
     if not available(record, arch):
-        return '<span class="unavailable">暂未发现</span>'
+        return f'<span class="unavailable">{arch} 暂未发现</span>'
     label = html.escape(f"下载影刀 {record['version']} {arch} 官方安装包", quote=True)
-    return (f'<div class="asset"><span class="file-size" title="{asset.get("size_bytes", "")} 字节">'
-            f'{format_size(asset.get("size_bytes"))}</span><a class="download" href="{html.escape(asset["url"], quote=True)}" '
-            f'aria-label="{label}">{DOWNLOAD_ICON}<span>下载</span></a></div>')
+    return (f'<a class="download" href="{html.escape(asset["url"], quote=True)}" '
+            f'aria-label="{label}">{DOWNLOAD_ICON}<span class="asset-arch">{arch}</span>'
+            f'<span class="file-size">{format_size(asset.get("size_bytes"))}</span></a>')
 
 
 def version_rows(records: list[dict]) -> str:
@@ -74,21 +95,21 @@ def version_rows(records: list[dict]) -> str:
         version = record["version"]
         row_id = anchor(version)
         has_notes = bool(record.get("changelog"))
-        date = record.get("published_at") or local_time(record.get("first_seen_at"), "%Y-%m-%d")
-        date_label = "官方发布日期" if record.get("published_at") else "首次收录"
+        date = file_modified(record)
+        timestamp = (f'<time datetime="{date.isoformat()}">{file_time(record)}</time>'
+                     if date else '<span class="missing-time">时间未提供</span>')
         note_summary = html.escape(summary(record), quote=True)
-        detail_label = html.escape(f"查看 {version} 的{'更新日志' if has_notes else '版本详情'}", quote=True)
-        rows.append(f'''<tr class="version-row" id="{row_id}" data-version="{version}" data-notes="{'yes' if has_notes else 'no'}" data-x64="{str(available(record, 'x64')).lower()}" data-x86="{str(available(record, 'x86')).lower()}">
-<td class="version-cell"><div class="version-title"><a href="#{row_id}">{version}</a>{'<span class="latest-badge">最新</span>' if index == 0 else ''}</div></td>
-<td class="date-cell"><time>{html.escape(date)}</time><span class="cell-caption">{date_label}</span></td>
-<td class="asset-cell" data-label="Windows x64">{html_asset(record, 'x64')}</td>
-<td class="asset-cell" data-label="Windows x86">{html_asset(record, 'x86')}</td>
-<td class="notes-cell"><div><span class="notes-summary" title="{note_summary}">{note_summary}</span><button class="icon-button notes-toggle" type="button" aria-label="{detail_label}" title="{detail_label}" aria-expanded="false" aria-controls="notes-{row_id}">{DETAIL_ICON}</button></div></td>
-</tr>''')
-        details = html.escape(record.get("changelog") or "该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。")
-        assets = record.get("assets", {})
-        modified = " · ".join(f"{arch}: {asset.get('last_modified') or '未提供'}" for arch, asset in assets.items() if asset.get("status") == "available")
-        rows.append(f'''<tr class="notes-row" id="notes-{row_id}" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>{version} · {'官方更新说明' if has_notes else '版本详情'}</h3>{'<a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a>' if has_notes else ''}</div><pre>{details}</pre><p class="notes-meta">首次收录：{local_time(record.get('first_seen_at'))}（北京时间）<br>服务器文件修改时间：{html.escape(modified or '未提供')}</p></div></td></tr>''')
+        detail_label = html.escape(f"展开 {version} 更新日志", quote=True)
+        details = html.escape(record.get("changelog") or "该版本暂无公开更新日志。")
+        rows.append(f'''<article class="version-row{' latest-entry' if index == 0 else ''}" id="{row_id}" data-version="{version}" data-notes="{'yes' if has_notes else 'no'}" data-x64="{str(available(record, 'x64')).lower()}" data-x86="{str(available(record, 'x86')).lower()}" aria-labelledby="title-{row_id}">
+<span class="timeline-node" aria-hidden="true"></span>
+<div class="version-card"><div class="version-header">
+<div class="version-meta"><h3 id="title-{row_id}"><button class="version-toggle" type="button" aria-label="{detail_label}" aria-expanded="true" aria-controls="notes-{row_id}">{version}</button></h3>{'<span class="latest-badge">最新</span>' if index == 0 else ''}{timestamp}<span class="expand-indicator" aria-hidden="true">{DETAIL_ICON}</span></div>
+<p class="version-summary">{note_summary}</p>
+<div class="entry-bottom"><div class="asset-group">{html_asset(record, 'x64')}{html_asset(record, 'x86')}</div><span class="expand-hint" aria-hidden="true">更新日志</span></div>
+</div>
+<div class="notes-panel" id="notes-{row_id}" role="region" aria-labelledby="title-{row_id}"><div class="notes-clip"><div class="notes-content"><div class="notes-heading"><h4>更新日志</h4>{'<a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">查看原文 ↗</a>' if has_notes else ''}</div><pre>{details}</pre><a class="permalink" href="#{row_id}">链接到此版本 ↗</a></div></div></div>
+</div></article>''')
     return "\n".join(rows)
 
 
@@ -98,7 +119,7 @@ def readme(catalog: dict, config: dict) -> str:
     packages = sum(available(record, arch) for record in records for arch in ARCHES)
     rows = []
     for record in records[:5]:
-        date = record.get("published_at") or "未公开"
+        date = file_time(record)
         note = summary(record).replace("|", "\\|")
         rows.append(f"| [{record['version']}]({site}#{anchor(record['version'])}) | {date} | {markdown_asset(record, 'x64')} | {markdown_asset(record, 'x86')} | [{note}]({site}#{anchor(record['version'])}) |")
     table = "\n".join(rows)
@@ -114,7 +135,7 @@ def readme(catalog: dict, config: dict) -> str:
 
 最后检测：**{local_time(catalog.get('checked_at'))}（北京时间）** · 已收录 **{len(records)}** 个版本 / **{packages}** 个可用安装包。
 
-| 版本 | 官方发布日期 | Windows x64 | Windows x86 | 更新说明 |
+| 版本 | 时间（UTC+8） | Windows x64 | Windows x86 | 更新说明 |
 | --- | --- | --- | --- | --- |
 {table}
 
@@ -129,7 +150,7 @@ def readme(catalog: dict, config: dict) -> str:
 def changelog(catalog: dict, config: dict) -> str:
     parts = ["# 已收录的全部版本", "", f"[打开完整网页]({config['site_url']}) · 最后检测：{local_time(catalog.get('checked_at'))}（北京时间）", ""]
     for record in catalog["versions"]:
-        parts.extend([f"## {record['version']}", "", f"官方发布日期：{record.get('published_at', '未公开')} · 首次收录：{local_time(record.get('first_seen_at'))}（北京时间）", "",
+        parts.extend([f"## {record['version']}", "", f"{file_time(record)}（UTC+8）", "",
                       f"- Windows x64：{markdown_asset(record, 'x64')}", f"- Windows x86：{markdown_asset(record, 'x86')}", "",
                       "```text", record.get("changelog") or "该版本暂无公开更新说明。", "```", ""])
     return "\n".join(parts)
@@ -138,15 +159,8 @@ def changelog(catalog: dict, config: dict) -> str:
 def render_all(root: Path, catalog: dict, config: dict) -> None:
     records = catalog["versions"]
     packages = sum(available(record, arch) for record in records for arch in ARCHES)
-    history = catalog.get("history_scan", {})
-    counts = history.get("counts", {})
-    history_status = ("本范围已完成" if history.get("complete") else
-                      f"已遍历 · {counts.get('error', 0)} 条待复查" if history.get("remaining_links") == 0 else
-                      "扫描进行中")
-    pending = catalog.get("last_scan", {}).get("pending_retries", 0)
     latest_x64 = next((record["assets"]["x64"] for record in records if available(record, "x64")), None)
     latest_download = (f'<a class="button primary" href="{html.escape(latest_x64["url"], quote=True)}">{DOWNLOAD_ICON}下载最新 x64</a>') if latest_x64 else ''
-    bases = catalog.get("bases", {})
     substitutions = {
         "REPOSITORY_URL": "https://github.com/" + config["repository"],
         "LATEST_VERSION": records[0]["version"] if records else "等待首次检测",
@@ -155,14 +169,7 @@ def render_all(root: Path, catalog: dict, config: dict) -> None:
         "CHECKED_TIME": local_time(catalog.get("checked_at"), "%H:%M"),
         "CHECKED_DATE": local_time(catalog.get("checked_at"), "%Y-%m-%d"),
         "VERSION_ROWS": version_rows(records),
-        "SCAN_STATUS": "增量检测完成" if not pending else "部分链接等待复查",
-        "SCAN_CLASS": "success" if not pending else "warning",
-        "BASE_X64": bases.get("x64", config["initial_version"]),
-        "BASE_X86": bases.get("x86", config["initial_version"]),
         "LATEST_DOWNLOAD": latest_download,
-        "HISTORY_RANGE": f"{history.get('lower_bound', config.get('minimum_version', '5.0.0'))} → {history.get('upper_bound', records[0]['version'] if records else config['initial_version'])}",
-        "HISTORY_STATUS": history_status + " · " + local_time(history.get("checked_at")) if history else "等待首次汇总",
-        "HISTORY_COUNTS": (f"{history['candidate_versions']:,} 个候选版本 · 已检查 {history.get('checked_links', sum(counts.values())):,} / {history['installer_links']:,} 条链接 · 可用 {counts.get('available', 0):,} · 不存在 {counts.get('not_found', 0):,} · 待复查 {counts.get('error', 0):,}") if history else "结果将在分片扫描完成后汇总",
     }
     page = (root / "site/template.html").read_text(encoding="utf-8")
     for key, value in substitutions.items():

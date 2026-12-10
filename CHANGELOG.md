@@ -4,7 +4,7 @@
 
 ## 6.4.14
 
-官方发布日期：2026-12-08 · 首次收录：2026-12-10 12:17（北京时间）
+2026-11-19 12:00（UTC+8）
 
 - Windows x64：[下载 · 701.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x64.exe)
 - Windows x86：[下载 · 680.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x86.exe)
@@ -29,7 +29,7 @@ https://www.yingdao.com/community/detaildiscuss?id=1019415212110471168&tag=%E5%A
 
 ## 6.3.39
 
-官方发布日期：2026-10-29 · 首次收录：2026-12-10 12:17（北京时间）
+2026-10-20 12:24（UTC+8）
 
 - Windows x64：[下载 · 700.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x64.exe)
 - Windows x86：[下载 · 679.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x86.exe)
@@ -55,7 +55,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.34
 
-官方发布日期：2026-10-16 · 首次收录：2026-12-10 12:17（北京时间）
+2026-10-10 15:56（UTC+8）
 
 - Windows x64：[下载 · 700.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x64.exe)
 - Windows x86：[下载 · 679.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x86.exe)
@@ -81,7 +81,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.31
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-09-23 22:54（UTC+8）
 
 - Windows x64：[下载 · 700.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x64.exe)
 - Windows x86：[下载 · 678.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x86.exe)
@@ -92,7 +92,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.27
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-09-22 20:12（UTC+8）
 
 - Windows x64：[下载 · 700.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x64.exe)
 - Windows x86：[下载 · 678.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x86.exe)
@@ -103,7 +103,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-09-11 21:43（UTC+8）
 
 - Windows x64：[下载 · 700.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x64.exe)
 - Windows x86：[下载 · 679.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x86.exe)
@@ -114,7 +114,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.21
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-09-11 18:44（UTC+8）
 
 - Windows x64：[下载 · 700.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x64.exe)
 - Windows x86：[下载 · 678.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x86.exe)
@@ -125,7 +125,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.13
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-09-02 20:56（UTC+8）
 
 - Windows x64：[下载 · 700.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x64.exe)
 - Windows x86：[下载 · 678.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x86.exe)
@@ -136,7 +136,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.12
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:18（北京时间）
+2026-08-27 14:47（UTC+8）
 
 - Windows x64：[下载 · 700.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x64.exe)
 - Windows x86：[下载 · 678.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x86.exe)
@@ -147,7 +147,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.9
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:19（北京时间）
+2026-08-20 20:21（UTC+8）
 
 - Windows x64：[下载 · 656.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x64.exe)
 - Windows x86：[下载 · 630.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x86.exe)
@@ -158,7 +158,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.6
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:19（北京时间）
+2026-08-18 20:14（UTC+8）
 
 - Windows x64：[下载 · 666.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x64.exe)
 - Windows x86：[下载 · 639.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x86.exe)
@@ -169,7 +169,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.3.5
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:19（北京时间）
+2026-08-18 13:38（UTC+8）
 
 - Windows x64：[下载 · 666.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x64.exe)
 - Windows x86：[下载 · 639.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x86.exe)
@@ -180,7 +180,7 @@ https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
 
 ## 6.2.23
 
-官方发布日期：2026-07-29 · 首次收录：2026-12-10 12:17（北京时间）
+2026-07-15 18:22（UTC+8）
 
 - Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x64.exe)
 - Windows x86：[下载 · 574.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x86.exe)
@@ -202,7 +202,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-07-10 19:38（UTC+8）
 
 - Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x64.exe)
 - Windows x86：[下载 · 574.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x86.exe)
@@ -213,7 +213,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.21
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-07-07 12:12（UTC+8）
 
 - Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x64.exe)
 - Windows x86：[下载 · 574.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.21-x86.exe)
@@ -224,7 +224,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-06-30 19:41（UTC+8）
 
 - Windows x64：[下载 · 602.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x64.exe)
 - Windows x86：[下载 · 574.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.20-x86.exe)
@@ -235,7 +235,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.18
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-06-24 18:06（UTC+8）
 
 - Windows x64：[下载 · 601.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x64.exe)
 - Windows x86：[下载 · 574.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.18-x86.exe)
@@ -246,7 +246,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.14
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-06-08 15:02（UTC+8）
 
 - Windows x64：[下载 · 602.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x64.exe)
 - Windows x86：[下载 · 575.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.14-x86.exe)
@@ -257,7 +257,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.2.13
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:04（北京时间）
+2026-06-04 15:57（UTC+8）
 
 - Windows x64：[下载 · 602.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x64.exe)
 - Windows x86：[下载 · 575.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.13-x86.exe)
@@ -268,7 +268,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.0.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+2026-05-20 11:35（UTC+8）
 
 - Windows x64：[下载 · 649.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x64.exe)
 - Windows x86：[下载 · 623.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.33-x86.exe)
@@ -279,7 +279,7 @@ https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE
 
 ## 6.0.30
 
-官方发布日期：2026-04-14 · 首次收录：2026-12-10 12:17（北京时间）
+2026-03-25 17:36（UTC+8）
 
 - Windows x64：[下载 · 650.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x64.exe)
 - Windows x86：[下载 · 623.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x86.exe)
@@ -308,7 +308,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 6.0.29
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+2026-03-24 21:43（UTC+8）
 
 - Windows x64：[下载 · 650.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x64.exe)
 - Windows x86：[下载 · 623.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.29-x86.exe)
@@ -319,7 +319,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 6.0.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+2026-03-11 15:54（UTC+8）
 
 - Windows x64：[下载 · 641.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x64.exe)
 - Windows x86：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.25-x86.exe)
@@ -330,7 +330,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 6.0.23
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+2026-03-10 16:05（UTC+8）
 
 - Windows x64：[下载 · 641.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x64.exe)
 - Windows x86：[下载 · 613.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.23-x86.exe)
@@ -341,7 +341,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 6.0.14
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:05（北京时间）
+2026-03-04 10:15（UTC+8）
 
 - Windows x64：[下载 · 641.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x64.exe)
 - Windows x86：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.14-x86.exe)
@@ -352,7 +352,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.44
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2026-01-04 13:45（UTC+8）
 
 - Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.44-x64.exe)
 - Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.44-x86.exe)
@@ -363,7 +363,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.41
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-12-24 14:54（UTC+8）
 
 - Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.41-x64.exe)
 - Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.41-x86.exe)
@@ -374,7 +374,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.40
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-12-18 22:03（UTC+8）
 
 - Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.40-x64.exe)
 - Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.40-x86.exe)
@@ -385,7 +385,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.37
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-12-05 13:51（UTC+8）
 
 - Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.37-x64.exe)
 - Windows x86：[下载 · 585.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.37-x86.exe)
@@ -396,7 +396,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.29
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-11-25 10:53（UTC+8）
 
 - Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.29-x64.exe)
 - Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.29-x86.exe)
@@ -407,7 +407,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-11-20 12:37（UTC+8）
 
 - Windows x64：[下载 · 614.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.25-x64.exe)
 - Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.25-x86.exe)
@@ -418,7 +418,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.32.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:44（北京时间）
+2025-11-17 16:00（UTC+8）
 
 - Windows x64：[下载 · 614.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.22-x64.exe)
 - Windows x86：[下载 · 585.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.32.22-x86.exe)
@@ -429,7 +429,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.34
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:46（北京时间）
+2025-11-06 09:38（UTC+8）
 
 - Windows x64：[下载 · 613.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.34-x64.exe)
 - Windows x86：[下载 · 585.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.34-x86.exe)
@@ -440,7 +440,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:46（北京时间）
+2025-11-03 14:37（UTC+8）
 
 - Windows x64：[下载 · 613.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.33-x64.exe)
 - Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.33-x86.exe)
@@ -451,7 +451,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.28
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-10-24 15:08（UTC+8）
 
 - Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.28-x64.exe)
 - Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.28-x86.exe)
@@ -462,7 +462,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.23
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-10-16 17:03（UTC+8）
 
 - Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.23-x64.exe)
 - Windows x86：[下载 · 585.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.23-x86.exe)
@@ -473,7 +473,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.21
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-10-11 10:19（UTC+8）
 
 - Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.21-x64.exe)
 - Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.21-x86.exe)
@@ -484,7 +484,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.17
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-09-28 10:15（UTC+8）
 
 - Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.17-x64.exe)
 - Windows x86：[下载 · 585.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.17-x86.exe)
@@ -495,7 +495,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.31.16
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-09-24 10:31（UTC+8）
 
 - Windows x64：[下载 · 613.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.16-x64.exe)
 - Windows x86：[下载 · 585.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.31.16-x86.exe)
@@ -506,7 +506,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.30.37
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-09-05 16:31（UTC+8）
 
 - Windows x64：[下载 · 609.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.37-x64.exe)
 - Windows x86：[下载 · 581.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.37-x86.exe)
@@ -517,7 +517,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.30.36
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-09-04 15:43（UTC+8）
 
 - Windows x64：[下载 · 609.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.36-x64.exe)
 - Windows x86：[下载 · 581.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.36-x86.exe)
@@ -528,7 +528,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.30.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-08-28 12:39（UTC+8）
 
 - Windows x64：[下载 · 609.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.32-x64.exe)
 - Windows x86：[下载 · 582.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.32-x86.exe)
@@ -539,7 +539,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.30.26
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-08-25 09:13（UTC+8）
 
 - Windows x64：[下载 · 604.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x64.exe)
 - Windows x86：[下载 · 577.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x86.exe)
@@ -550,7 +550,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.30.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-08-18 19:10（UTC+8）
 
 - Windows x64：[下载 · 604.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.20-x64.exe)
 - Windows x86：[下载 · 577.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.20-x86.exe)
@@ -561,7 +561,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-09-04 17:04（UTC+8）
 
 - Windows x64：暂未发现
 - Windows x86：[下载 · 575.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.32-x86.exe)
@@ -572,7 +572,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-08-06 10:27（UTC+8）
 
 - Windows x64：[下载 · 643.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.30-x64.exe)
 - Windows x86：[下载 · 615.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.30-x86.exe)
@@ -583,7 +583,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.27
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-08-05 18:03（UTC+8）
 
 - Windows x64：[下载 · 603.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.27-x64.exe)
 - Windows x86：[下载 · 575.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.27-x86.exe)
@@ -594,7 +594,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-31 16:36（UTC+8）
 
 - Windows x64：[下载 · 643.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.25-x64.exe)
 - Windows x86：[下载 · 615.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.25-x86.exe)
@@ -605,7 +605,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.24
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-23 21:57（UTC+8）
 
 - Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.24-x64.exe)
 - Windows x86：[下载 · 576.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.24-x86.exe)
@@ -616,7 +616,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.23
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-23 09:21（UTC+8）
 
 - Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.23-x64.exe)
 - Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.23-x86.exe)
@@ -627,7 +627,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-22 10:32（UTC+8）
 
 - Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.22-x64.exe)
 - Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.22-x86.exe)
@@ -638,7 +638,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-21 10:13（UTC+8）
 
 - Windows x64：[下载 · 604.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.20-x64.exe)
 - Windows x86：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.20-x86.exe)
@@ -649,7 +649,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.19
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-18 15:51（UTC+8）
 
 - Windows x64：[下载 · 603.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.19-x64.exe)
 - Windows x86：[下载 · 576.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.19-x86.exe)
@@ -660,7 +660,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.29.14
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:47（北京时间）
+2025-07-15 15:50（UTC+8）
 
 - Windows x64：[下载 · 603.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.14-x64.exe)
 - Windows x86：[下载 · 576.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.14-x86.exe)
@@ -671,7 +671,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.38
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-07-02 10:23（UTC+8）
 
 - Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.38-x64.exe)
 - Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.38-x86.exe)
@@ -682,7 +682,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.34
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-26 15:10（UTC+8）
 
 - Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.34-x64.exe)
 - Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.34-x86.exe)
@@ -693,7 +693,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-25 16:07（UTC+8）
 
 - Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.32-x64.exe)
 - Windows x86：[下载 · 569.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.32-x86.exe)
@@ -704,7 +704,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-24 10:00（UTC+8）
 
 - Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.30-x64.exe)
 - Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.30-x86.exe)
@@ -715,7 +715,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.29
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-23 13:50（UTC+8）
 
 - Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.29-x64.exe)
 - Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.29-x86.exe)
@@ -726,7 +726,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.26
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-17 19:33（UTC+8）
 
 - Windows x64：[下载 · 597.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.26-x64.exe)
 - Windows x86：[下载 · 570.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.26-x86.exe)
@@ -737,7 +737,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.24
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-17 09:27（UTC+8）
 
 - Windows x64：[下载 · 597.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.24-x64.exe)
 - Windows x86：[下载 · 570.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.24-x86.exe)
@@ -748,7 +748,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.28.21
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-06-12 13:37（UTC+8）
 
 - Windows x64：[下载 · 597.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.21-x64.exe)
 - Windows x86：[下载 · 569.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.28.21-x86.exe)
@@ -759,7 +759,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.27.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:48（北京时间）
+2025-05-23 17:00（UTC+8）
 
 - Windows x64：[下载 · 596.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.30-x64.exe)
 - Windows x86：[下载 · 569.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.30-x86.exe)
@@ -770,7 +770,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.27.27
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:50（北京时间）
+2025-05-20 09:38（UTC+8）
 
 - Windows x64：[下载 · 596.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.27-x64.exe)
 - Windows x86：[下载 · 569.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.27-x86.exe)
@@ -781,7 +781,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.27.26
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:50（北京时间）
+2025-05-16 14:27（UTC+8）
 
 - Windows x64：[下载 · 596.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.26-x64.exe)
 - Windows x86：[下载 · 569.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.27.26-x86.exe)
@@ -792,7 +792,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.26.34
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+2025-04-22 20:13（UTC+8）
 
 - Windows x64：[下载 · 596.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.34-x64.exe)
 - Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.34-x86.exe)
@@ -803,7 +803,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.26.24
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+2025-04-15 10:35（UTC+8）
 
 - Windows x64：[下载 · 596.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.24-x64.exe)
 - Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.24-x86.exe)
@@ -814,7 +814,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.26.18
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+2025-04-08 09:51（UTC+8）
 
 - Windows x64：[下载 · 596.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.18-x64.exe)
 - Windows x86：[下载 · 568.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.26.18-x86.exe)
@@ -825,7 +825,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.52
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:51（北京时间）
+2025-03-28 16:33（UTC+8）
 
 - Windows x64：[下载 · 596.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.52-x64.exe)
 - Windows x86：[下载 · 568.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.52-x86.exe)
@@ -836,7 +836,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.48
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-03-25 16:49（UTC+8）
 
 - Windows x64：[下载 · 595.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.48-x64.exe)
 - Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.48-x86.exe)
@@ -847,7 +847,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.47
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-03-24 10:26（UTC+8）
 
 - Windows x64：[下载 · 595.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.47-x64.exe)
 - Windows x86：[下载 · 567.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.47-x86.exe)
@@ -858,7 +858,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.38
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-03-14 16:45（UTC+8）
 
 - Windows x64：[下载 · 595.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.38-x64.exe)
 - Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.38-x86.exe)
@@ -869,7 +869,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.36
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-03-11 15:28（UTC+8）
 
 - Windows x64：[下载 · 595.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x64.exe)
 - Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x86.exe)
@@ -880,7 +880,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.25.34
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-03-07 18:01（UTC+8）
 
 - Windows x64：[下载 · 595.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.34-x64.exe)
 - Windows x86：[下载 · 567.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.34-x86.exe)
@@ -891,7 +891,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.24.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-02-12 14:55（UTC+8）
 
 - Windows x64：[下载 · 575.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.25-x64.exe)
 - Windows x86：[下载 · 549.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.25-x86.exe)
@@ -902,7 +902,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.24.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:53（北京时间）
+2025-01-15 11:38（UTC+8）
 
 - Windows x64：[下载 · 575.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.20-x64.exe)
 - Windows x86：[下载 · 550.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.24.20-x86.exe)
@@ -913,7 +913,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.23.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 12:19（北京时间）
+2025-01-06 10:03（UTC+8）
 
 - Windows x64：[下载 · 536.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x64.exe)
 - Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x86.exe)
@@ -924,7 +924,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.23.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+2024-12-23 16:26（UTC+8）
 
 - Windows x64：[下载 · 536.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.32-x64.exe)
 - Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.32-x86.exe)
@@ -935,7 +935,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.23.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+2024-12-19 20:19（UTC+8）
 
 - Windows x64：[下载 · 536.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.30-x64.exe)
 - Windows x86：[下载 · 513.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.30-x86.exe)
@@ -946,7 +946,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.23.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+2024-12-16 10:13（UTC+8）
 
 - Windows x64：[下载 · 536.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.22-x64.exe)
 - Windows x86：[下载 · 513.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.22-x86.exe)
@@ -957,7 +957,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.22.66
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+2024-11-26 10:42（UTC+8）
 
 - Windows x64：[下载 · 529.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.66-x64.exe)
 - Windows x86：[下载 · 507.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.66-x86.exe)
@@ -968,7 +968,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.22.36
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:54（北京时间）
+2024-10-25 13:36（UTC+8）
 
 - Windows x64：[下载 · 528.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.36-x64.exe)
 - Windows x86：[下载 · 505.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.22.36-x86.exe)
@@ -979,7 +979,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.21.27
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+2024-09-20 15:07（UTC+8）
 
 - Windows x64：[下载 · 414.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.27-x64.exe)
 - Windows x86：[下载 · 397.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.27-x86.exe)
@@ -990,7 +990,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.21.17
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+2024-09-05 15:38（UTC+8）
 
 - Windows x64：[下载 · 414.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.17-x64.exe)
 - Windows x86：[下载 · 397.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.21.17-x86.exe)
@@ -1001,7 +1001,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.20.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+2024-08-19 21:16（UTC+8）
 
 - Windows x64：[下载 · 412.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.22-x64.exe)
 - Windows x86：[下载 · 395.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.22-x86.exe)
@@ -1012,7 +1012,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.20.14
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+2024-08-02 16:18（UTC+8）
 
 - Windows x64：[下载 · 409.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.14-x64.exe)
 - Windows x86：[下载 · 392.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.14-x86.exe)
@@ -1023,7 +1023,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.20.12
 
-官方发布日期：未公开 · 首次收录：2026-12-10 13:59（北京时间）
+2024-07-29 11:56（UTC+8）
 
 - Windows x64：[下载 · 409.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.12-x64.exe)
 - Windows x86：[下载 · 392.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.20.12-x86.exe)
@@ -1034,7 +1034,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.19.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-07-11 15:16（UTC+8）
 
 - Windows x64：[下载 · 409.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.19.22-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.19.22-x86.exe)
@@ -1045,7 +1045,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.18.45
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-07-02 17:14（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.45-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.45-x86.exe)
@@ -1056,7 +1056,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.18.41
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-06-24 20:07（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.41-x64.exe)
 - Windows x86：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.41-x86.exe)
@@ -1067,7 +1067,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.18.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-06-10 14:10（UTC+8）
 
 - Windows x64：[下载 · 409.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.33-x64.exe)
 - Windows x86：[下载 · 391.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.18.33-x86.exe)
@@ -1078,7 +1078,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.17.55
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-05-20 21:29（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.55-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.55-x86.exe)
@@ -1089,7 +1089,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.17.53
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-05-15 11:07（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.53-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.53-x86.exe)
@@ -1100,7 +1100,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.17.41
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-05-07 11:58（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.41-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.41-x86.exe)
@@ -1111,7 +1111,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.17.36
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:00（北京时间）
+2024-04-26 10:29（UTC+8）
 
 - Windows x64：[下载 · 409.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.36-x64.exe)
 - Windows x86：[下载 · 392.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.36-x86.exe)
@@ -1122,7 +1122,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.17.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-04-16 11:00（UTC+8）
 
 - Windows x64：[下载 · 409.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.20-x64.exe)
 - Windows x86：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.20-x86.exe)
@@ -1133,7 +1133,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.16.50
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-04-09 16:46（UTC+8）
 
 - Windows x64：[下载 · 409.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.50-x64.exe)
 - Windows x86：[下载 · 392.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.50-x86.exe)
@@ -1144,7 +1144,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.16.48
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-03-28 11:11（UTC+8）
 
 - Windows x64：[下载 · 409.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.48-x64.exe)
 - Windows x86：[下载 · 392.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.48-x86.exe)
@@ -1155,7 +1155,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.16.44
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-03-20 09:55（UTC+8）
 
 - Windows x64：[下载 · 408.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.44-x64.exe)
 - Windows x86：[下载 · 391.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.44-x86.exe)
@@ -1166,7 +1166,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.16.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-03-11 10:15（UTC+8）
 
 - Windows x64：[下载 · 408.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.25-x64.exe)
 - Windows x86：[下载 · 391.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.16.25-x86.exe)
@@ -1177,7 +1177,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.52
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-03-04 11:17（UTC+8）
 
 - Windows x64：[下载 · 408.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.52-x64.exe)
 - Windows x86：[下载 · 390.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.52-x86.exe)
@@ -1188,7 +1188,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.50
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-02-22 10:34（UTC+8）
 
 - Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.50-x64.exe)
 - Windows x86：[下载 · 390.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.50-x86.exe)
@@ -1199,7 +1199,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.47
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-02-18 10:31（UTC+8）
 
 - Windows x64：[下载 · 353.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.47-x64.exe)
 - Windows x86：[下载 · 390.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.47-x86.exe)
@@ -1210,7 +1210,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.40
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-01-23 20:42（UTC+8）
 
 - Windows x64：[下载 · 408.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.40-x64.exe)
 - Windows x86：[下载 · 390.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.40-x86.exe)
@@ -1221,7 +1221,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.39
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-01-22 09:27（UTC+8）
 
 - Windows x64：[下载 · 408.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.39-x64.exe)
 - Windows x86：[下载 · 390.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.39-x86.exe)
@@ -1232,7 +1232,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-01-07 19:56（UTC+8）
 
 - Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.32-x64.exe)
 - Windows x86：[下载 · 390.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.32-x86.exe)
@@ -1243,7 +1243,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-01-05 11:19（UTC+8）
 
 - Windows x64：[下载 · 408.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.30-x64.exe)
 - Windows x86：[下载 · 390.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.30-x86.exe)
@@ -1254,7 +1254,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.15.27
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:01（北京时间）
+2024-01-03 18:10（UTC+8）
 
 - Windows x64：[下载 · 408.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.27-x64.exe)
 - Windows x86：[下载 · 391.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.15.27-x86.exe)
@@ -1265,7 +1265,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.39
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-12-28 16:46（UTC+8）
 
 - Windows x64：[下载 · 389.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.39-x64.exe)
 - Windows x86：[下载 · 372.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.39-x86.exe)
@@ -1276,7 +1276,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.38
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-12-08 10:36（UTC+8）
 
 - Windows x64：[下载 · 389.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.38-x64.exe)
 - Windows x86：[下载 · 372.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.38-x86.exe)
@@ -1287,7 +1287,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.30
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-11-29 20:16（UTC+8）
 
 - Windows x64：[下载 · 389.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.30-x64.exe)
 - Windows x86：[下载 · 372.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.30-x86.exe)
@@ -1298,7 +1298,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-11-16 13:49（UTC+8）
 
 - Windows x64：[下载 · 388.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.25-x64.exe)
 - Windows x86：[下载 · 372.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.25-x86.exe)
@@ -1309,7 +1309,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.22
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-11-03 17:26（UTC+8）
 
 - Windows x64：[下载 · 390.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.22-x64.exe)
 - Windows x86：[下载 · 373.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.22-x86.exe)
@@ -1320,7 +1320,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.14.18
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-10-24 20:50（UTC+8）
 
 - Windows x64：[下载 · 316.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.18-x64.exe)
 - Windows x86：[下载 · 299.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.14.18-x86.exe)
@@ -1331,7 +1331,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.13.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-08-29 16:39（UTC+8）
 
 - Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.33-x64.exe)
 - Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.33-x86.exe)
@@ -1342,7 +1342,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.13.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-08-23 09:41（UTC+8）
 
 - Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.32-x64.exe)
 - Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.32-x86.exe)
@@ -1353,7 +1353,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.13.31
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-08-16 15:34（UTC+8）
 
 - Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.31-x64.exe)
 - Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.31-x86.exe)
@@ -1364,7 +1364,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.13.28
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:02（北京时间）
+2023-08-10 10:24（UTC+8）
 
 - Windows x64：[下载 · 388.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.28-x64.exe)
 - Windows x86：[下载 · 371.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.13.28-x86.exe)
@@ -1375,7 +1375,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.12.31
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-07-26 16:15（UTC+8）
 
 - Windows x64：[下载 · 394.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.31-x64.exe)
 - Windows x86：[下载 · 376.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.31-x86.exe)
@@ -1386,7 +1386,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.12.26
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-07-04 17:50（UTC+8）
 
 - Windows x64：[下载 · 390.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.26-x64.exe)
 - Windows x86：[下载 · 373.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.26-x86.exe)
@@ -1397,7 +1397,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.12.23
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-06-14 16:36（UTC+8）
 
 - Windows x64：[下载 · 392.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.23-x64.exe)
 - Windows x86：[下载 · 374.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.12.23-x86.exe)
@@ -1408,7 +1408,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.11.33
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-06-08 11:33（UTC+8）
 
 - Windows x64：[下载 · 387.6 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.33-x64.exe)
 - Windows x86：[下载 · 370.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.33-x86.exe)
@@ -1419,7 +1419,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.11.32
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-06-07 14:46（UTC+8）
 
 - Windows x64：[下载 · 387.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.32-x64.exe)
 - Windows x86：[下载 · 370.3 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.32-x86.exe)
@@ -1430,7 +1430,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.11.25
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-05-26 13:20（UTC+8）
 
 - Windows x64：[下载 · 387.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.25-x64.exe)
 - Windows x86：[下载 · 370.4 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.25-x86.exe)
@@ -1441,7 +1441,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.11.24
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-05-22 10:54（UTC+8）
 
 - Windows x64：[下载 · 387.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.24-x64.exe)
 - Windows x86：[下载 · 370.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.11.24-x86.exe)
@@ -1452,7 +1452,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.10.36
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:03（北京时间）
+2023-05-06 10:33（UTC+8）
 
 - Windows x64：[下载 · 420.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.36-x64.exe)
 - Windows x86：[下载 · 403.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.36-x86.exe)
@@ -1463,7 +1463,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.10.20
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+2023-04-04 16:35（UTC+8）
 
 - Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.20-x64.exe)
 - Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.20-x86.exe)
@@ -1474,7 +1474,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.10.18
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+2023-04-03 09:13（UTC+8）
 
 - Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.18-x64.exe)
 - Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.18-x86.exe)
@@ -1485,7 +1485,7 @@ https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE
 
 ## 5.10.15
 
-官方发布日期：未公开 · 首次收录：2026-12-10 14:04（北京时间）
+2023-03-23 19:41（UTC+8）
 
 - Windows x64：[下载 · 418.8 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.15-x64.exe)
 - Windows x86：[下载 · 402.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.10.15-x86.exe)
