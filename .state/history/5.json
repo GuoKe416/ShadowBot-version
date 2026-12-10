@@ -22911,7 +22911,7 @@
       "version": "5.29.32",
       "architecture": "x64",
       "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.29.32-x64.exe",
-      "checked_at": "2026-12-10T06:08:22+00:00",
+      "checked_at": "2026-12-10T06:12:48+00:00",
       "head_status": 403,
       "status": "error",
       "error": "HTTP Error 403: Forbidden"
@@ -22920,7 +22920,7 @@
       "version": "5.17.45",
       "architecture": "x64",
       "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.45-x64.exe",
-      "checked_at": "2026-12-10T06:08:22+00:00",
+      "checked_at": "2026-12-10T06:12:48+00:00",
       "head_status": 200,
       "range_status": 206,
       "size_bytes": 24049,
@@ -22936,7 +22936,7 @@
       "version": "5.17.45",
       "architecture": "x86",
       "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.17.45-x86.exe",
-      "checked_at": "2026-12-10T06:08:22+00:00",
+      "checked_at": "2026-12-10T06:12:48+00:00",
       "head_status": 200,
       "range_status": 206,
       "size_bytes": 24049,
@@ -22950,7 +22950,7 @@
     }
   },
   "upper_bound": "6.4.14",
-  "checked_at": "2026-12-10T06:08:23+00:00",
+  "checked_at": "2026-12-10T06:12:51+00:00",
   "candidate_versions": 10000,
   "installer_links": 20000,
   "counts": {

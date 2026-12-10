@@ -5038,7 +5038,7 @@
       ]
     }
   ],
-  "checked_at": "2026-12-10T06:15:46+00:00",
+  "checked_at": "2026-12-10T06:16:15+00:00",
   "bases": {
     "x64": "6.4.14",
     "x86": "6.4.14"
@@ -5067,7 +5067,7 @@
   },
   "history_scan": {
     "started_at": "2026-12-10T05:03:57+00:00",
-    "checked_at": "2026-12-10T06:08:23+00:00",
+    "checked_at": "2026-12-10T06:12:51+00:00",
     "lower_bound": "5.0.0",
     "upper_bound": "6.4.14",
     "max_minor": 99,
@@ -5095,7 +5095,7 @@
           "max_patch": 99
         },
         "upper_bound": "6.4.14",
-        "checked_at": "2026-12-10T06:08:23+00:00",
+        "checked_at": "2026-12-10T06:12:51+00:00",
         "candidate_versions": 10000,
         "installer_links": 20000,
         "counts": {
@@ -5113,7 +5113,7 @@
           "max_patch": 99
         },
         "upper_bound": "6.4.14",
-        "checked_at": "2026-12-10T05:40:42+00:00",
+        "checked_at": "2026-12-10T06:12:44+00:00",
         "candidate_versions": 415,
         "installer_links": 830,
         "counts": {
