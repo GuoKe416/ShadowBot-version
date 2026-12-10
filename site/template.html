@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="影刀 ShadowBot Windows 历史版本目录。查看 x64/x86 安装包大小、官方更新日志，直接从官方服务器下载。每小时自动检测。">
+  <meta name="theme-color" content="#6554c0">
+  <title>ShadowBot Version · 影刀版本历史</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="./" aria-label="ShadowBot Version 首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span>ShadowBot<span class="brand-divider">/</span><span class="brand-sub">versions</span></span></a>
+    <a class="github-link" href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.07c-3.1.68-3.75-1.31-3.75-1.31-.51-1.29-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.07-1.24-5.07-5.5 0-1.21.43-2.2 1.15-2.98-.12-.28-.5-1.41.11-2.94 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.43 3.04-1.14 3.04-1.14.61 1.53.23 2.66.12 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span><span aria-hidden="true">↗</span></a>
+  </div></header>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> WINDOWS VERSION DIRECTORY</div>
+      <h1 id="hero-title">影刀版本历史，<br class="mobile-break">一目了然<span class="title-dot">。</span></h1>
+      <p class="hero-description">查找你需要的版本，了解每一次更新。<br>安装包直接来自官方服务器，x64 与 x86 分别收录。</p>
+      <div class="hero-tags"><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 10 3 3 5-6M10 2l6 2v5c0 4-6 8-6 8S4 13 4 9V4l6-2Z" stroke-linecap="round" stroke-linejoin="round"/></svg>官方直链</span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2" stroke-linecap="round"/></svg>每小时自动检测</span></div>
+      <div class="hero-decoration" aria-hidden="true"><div class="deco-card back"><span>version history</span><div></div><div></div><div></div></div><div class="deco-card front"><span class="deco-label">LATEST DISCOVERY</span><strong>{{LATEST_VERSION}}</strong><div class="deco-rule"></div><span class="deco-bottom"><span class="live-dot"></span> Windows <span>x64 / x86</span></span></div></div>
+    </section>
+
+    <section class="stats" aria-label="收录统计">
+      <div class="stat"><span class="stat-label">已收录版本</span><div><strong>{{VERSION_COUNT}}</strong><span class="stat-unit">个版本</span></div></div>
+      <div class="stat"><span class="stat-label">可用安装包</span><div><strong>{{PACKAGE_COUNT}}</strong><span class="stat-unit">x64 / x86</span></div></div>
+      <div class="stat"><span class="stat-label">最近检测 · 北京时间</span><div><strong>{{CHECKED_TIME}}</strong><span class="stat-unit">{{CHECKED_DATE}}</span></div></div>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading"><div><h2 id="catalog-title">版本目录<span class="count-badge">{{VERSION_COUNT}}</span></h2><p>选择架构下载，展开查看更新说明。</p></div><span class="scan-status"><span class="live-dot" aria-hidden="true"></span>{{SCAN_STATUS}}</span></div>
+      <div class="toolbar"><label class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4" stroke-linecap="round"/></svg><span class="sr-only">搜索版本号</span><input id="version-search" type="search" placeholder="搜索版本号，例如 6.3.9" autocomplete="off"></label><label class="architecture"><span class="sr-only">筛选架构</span><select id="architecture-filter"><option value="all">全部架构</option><option value="x64">仅看 x64</option><option value="x86">仅看 x86</option></select><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></label><span id="result-count" class="result-count" aria-live="polite">共 {{VERSION_COUNT}} 个版本</span></div>
+      <div class="table-wrap"><table class="version-table"><thead><tr><th scope="col">版本</th><th scope="col">日期</th><th scope="col">Windows x64</th><th scope="col">Windows x86</th><th scope="col">更新说明</th></tr></thead><tbody>{{VERSION_ROWS}}</tbody></table><div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>没有找到匹配的版本</h3><p>试试更短的版本号，或切换架构筛选。</p><button id="clear-filters" type="button">清除筛选</button></div></div>
+      <div class="catalog-footer"><span>按版本号从新到旧排列</span><a href="versions.json">JSON 数据 <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <aside class="catalog-note"><span class="note-icon" aria-hidden="true">i</span><p>这里展示已收录的版本，不代表官方完整发行清单。官网未提供日志的版本会保留文件信息，并标明暂无公开更新说明。</p></aside>
+  </main>
+  <footer class="site-footer"><div><span class="footer-brand">ShadowBot Version</span><span>社区维护的影刀版本目录 · 安装包由官方服务器提供</span></div><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">在 GitHub 查看项目 ↗</a></footer>
+</body>
+</html>

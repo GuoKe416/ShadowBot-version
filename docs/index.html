@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="影刀 ShadowBot Windows 历史版本目录。查看 x64/x86 安装包大小、官方更新日志，直接从官方服务器下载。每小时自动检测。">
+  <meta name="theme-color" content="#6554c0">
+  <title>ShadowBot Version · 影刀版本历史</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="./" aria-label="ShadowBot Version 首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span>ShadowBot<span class="brand-divider">/</span><span class="brand-sub">versions</span></span></a>
+    <a class="github-link" href="https://github.com/GuoKe416/ShadowBot-version" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.07c-3.1.68-3.75-1.31-3.75-1.31-.51-1.29-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.07-1.24-5.07-5.5 0-1.21.43-2.2 1.15-2.98-.12-.28-.5-1.41.11-2.94 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.43 3.04-1.14 3.04-1.14.61 1.53.23 2.66.12 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span><span aria-hidden="true">↗</span></a>
+  </div></header>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> WINDOWS VERSION DIRECTORY</div>
+      <h1 id="hero-title">影刀版本历史，<br class="mobile-break">一目了然<span class="title-dot">。</span></h1>
+      <p class="hero-description">查找你需要的版本，了解每一次更新。<br>安装包直接来自官方服务器，x64 与 x86 分别收录。</p>
+      <div class="hero-tags"><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 10 3 3 5-6M10 2l6 2v5c0 4-6 8-6 8S4 13 4 9V4l6-2Z" stroke-linecap="round" stroke-linejoin="round"/></svg>官方直链</span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2" stroke-linecap="round"/></svg>每小时自动检测</span></div>
+      <div class="hero-decoration" aria-hidden="true"><div class="deco-card back"><span>version history</span><div></div><div></div><div></div></div><div class="deco-card front"><span class="deco-label">LATEST DISCOVERY</span><strong>6.4.14</strong><div class="deco-rule"></div><span class="deco-bottom"><span class="live-dot"></span> Windows <span>x64 / x86</span></span></div></div>
+    </section>
+
+    <section class="stats" aria-label="收录统计">
+      <div class="stat"><span class="stat-label">已收录版本</span><div><strong>15</strong><span class="stat-unit">个版本</span></div></div>
+      <div class="stat"><span class="stat-label">可用安装包</span><div><strong>30</strong><span class="stat-unit">x64 / x86</span></div></div>
+      <div class="stat"><span class="stat-label">最近检测 · 北京时间</span><div><strong>12:19</strong><span class="stat-unit">2026-12-10</span></div></div>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading"><div><h2 id="catalog-title">版本目录<span class="count-badge">15</span></h2><p>选择架构下载，展开查看更新说明。</p></div><span class="scan-status"><span class="live-dot" aria-hidden="true"></span>扫描完成</span></div>
+      <div class="toolbar"><label class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4" stroke-linecap="round"/></svg><span class="sr-only">搜索版本号</span><input id="version-search" type="search" placeholder="搜索版本号，例如 6.3.9" autocomplete="off"></label><label class="architecture"><span class="sr-only">筛选架构</span><select id="architecture-filter"><option value="all">全部架构</option><option value="x64">仅看 x64</option><option value="x86">仅看 x86</option></select><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></label><span id="result-count" class="result-count" aria-live="polite">共 15 个版本</span></div>
+      <div class="table-wrap"><table class="version-table"><thead><tr><th scope="col">版本</th><th scope="col">日期</th><th scope="col">Windows x64</th><th scope="col">Windows x86</th><th scope="col">更新说明</th></tr></thead><tbody><tr class="version-row" id="v6-4-14" data-version="6.4.14" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-4-14">6.4.14</a><span class="latest-badge">最新发现</span></div><span class="source-label">官网记录</span></td>
+<td class="date-cell"><time>2026-12-08</time><span class="cell-caption">官方发布日期</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="736037696 字节">701.9 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x64.exe" aria-label="下载影刀 6.4.14 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="713190208 字节">680.2 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x86.exe" aria-label="下载影刀 6.4.14 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-4-14">更新日志<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-4-14" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.4.14 · 官方更新说明</h3><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a></div><pre>[更新内容]
+嗨，影刀的伙伴，好久不见，来看看 6.4 版本的新变化吧：
+新功能
+1. AI 流程助手支持查看修改前后的变更，帮助你快速了解流程调整内容。
+2. AI 流程助手支持调用自定义指令，让流程生成更贴合实际需求。
+3. 创建本地副本后，可将流程中使用的云元素一键替换为本地元素副本。
+优化
+1. 优化 AI 流程助手的生成速度，缩短等待时间。
+2. 在线咨询工单的聊天窗口支持调整大小，方便灵活查看和处理对话。
+3. 修复发送邮件指令中，用户名和授权码未根据 SMTP 身份验证选项正确显示或隐藏的问题。
+4. 修复获取邮件指令中，邮箱配置项未根据邮箱类型正确显示或隐藏的问题。
+[了解更多]
+https://www.yingdao.com/community/detaildiscuss?id=1019415212110471168&amp;tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&amp;from=article
+[提示版本号]
+6.4.14</pre><p class="notes-meta">首次收录：2026-12-10 12:17（北京时间）<br>服务器文件修改时间：x64: Thu, 19 Nov 2026 04:00:23 GMT · x86: Thu, 19 Nov 2026 03:44:18 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-39" data-version="6.3.39" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-39">6.3.39</a></div><span class="source-label">官网记录</span></td>
+<td class="date-cell"><time>2026-10-29</time><span class="cell-caption">官方发布日期</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734702400 字节">700.7 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x64.exe" aria-label="下载影刀 6.3.39 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="712140096 字节">679.1 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x86.exe" aria-label="下载影刀 6.3.39 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-39">更新日志<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-39" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.39 · 官方更新说明</h3><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a></div><pre>[更新内容]
+嗨，影刀的伙伴，好久不见，来看看 6.3 版本的新变化吧：
+新功能
+1. AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。
+2. 新增「选择日期(AI)」指令：通过 AI 智能识别日期面板，自动定位并选择指定日期。（支持网页 / 桌面自动化、运行时智能修复）
+3. 影刀技能（CLI 版）：现已面向所有用户开放。可通过 Cursor、Claude Code 等 Agent 工具调用影刀，执行运行应用等操作。
+优化
+1. 优化 Chrome 悬浮层及 Java 窗口的匹配逻辑。
+2. 优化桌面元素的鼠标移动和键盘输入。
+3. &quot;打开手机 App&quot;指令支持多用户及 Activity。
+4. 修复微信元素捕获异常的问题。
+5. 修复南北 ERP 升级导致的元素偏移问题。
+[了解更多]
+https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
+[提示版本号]
+6.3.5</pre><p class="notes-meta">首次收录：2026-12-10 12:17（北京时间）<br>服务器文件修改时间：x64: Tue, 20 Oct 2026 04:24:43 GMT · x86: Tue, 20 Oct 2026 03:53:39 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-34" data-version="6.3.34" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-34">6.3.34</a></div><span class="source-label">官网记录</span></td>
+<td class="date-cell"><time>2026-10-16</time><span class="cell-caption">官方发布日期</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734529856 字节">700.5 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x64.exe" aria-label="下载影刀 6.3.34 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711977792 字节">679.0 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x86.exe" aria-label="下载影刀 6.3.34 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-34">更新日志<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-34" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.34 · 官方更新说明</h3><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a></div><pre>[更新内容]
+嗨，影刀的伙伴，好久不见，来看看 6.3 版本的新变化吧：
+新功能
+1. AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。
+2. 新增「选择日期(AI)」指令：通过 AI 智能识别日期面板，自动定位并选择指定日期。（支持网页 / 桌面自动化、运行时智能修复）
+3. 影刀技能（CLI 版）：现已面向所有用户开放。可通过 Cursor、Claude Code 等 Agent 工具调用影刀，执行运行应用等操作。
+优化
+1. 优化 Chrome 悬浮层及 Java 窗口的匹配逻辑。
+2. 优化桌面元素的鼠标移动和键盘输入。
+3. &quot;打开手机 App&quot;指令支持多用户及 Activity。
+4. 修复微信元素捕获异常的问题。
+5. 修复南北 ERP 升级导致的元素偏移问题。
+[了解更多]
+https://www.yingdao.com/community/detaildiscuss?id=985848597913886720
+[提示版本号]
+6.3.5</pre><p class="notes-meta">首次收录：2026-12-10 12:17（北京时间）<br>服务器文件修改时间：x64: Sat, 10 Oct 2026 07:29:49 GMT · x86: Sat, 10 Oct 2026 07:56:11 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-31" data-version="6.3.31" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-31">6.3.31</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734407488 字节">700.4 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x64.exe" aria-label="下载影刀 6.3.31 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711919936 字节">678.9 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x86.exe" aria-label="下载影刀 6.3.31 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-31">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-31" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.31 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Wed, 23 Sep 2026 14:32:29 GMT · x86: Wed, 23 Sep 2026 14:54:04 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-27" data-version="6.3.27" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-27">6.3.27</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734306624 字节">700.3 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x64.exe" aria-label="下载影刀 6.3.27 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711752512 字节">678.8 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x86.exe" aria-label="下载影刀 6.3.27 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-27">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-27" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.27 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Tue, 22 Sep 2026 11:31:42 GMT · x86: Tue, 22 Sep 2026 12:12:58 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-22" data-version="6.3.22" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-22">6.3.22</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734168896 字节">700.2 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x64.exe" aria-label="下载影刀 6.3.22 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711978304 字节">679.0 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x86.exe" aria-label="下载影刀 6.3.22 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-22">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-22" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.22 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Fri, 11 Sep 2026 13:32:44 GMT · x86: Fri, 11 Sep 2026 13:43:26 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-21" data-version="6.3.21" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-21">6.3.21</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734362944 字节">700.3 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x64.exe" aria-label="下载影刀 6.3.21 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711779648 字节">678.8 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x86.exe" aria-label="下载影刀 6.3.21 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-21">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-21" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.21 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Fri, 11 Sep 2026 08:31:56 GMT · x86: Fri, 11 Sep 2026 10:44:18 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-13" data-version="6.3.13" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-13">6.3.13</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734315840 字节">700.3 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x64.exe" aria-label="下载影刀 6.3.13 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711749440 字节">678.8 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x86.exe" aria-label="下载影刀 6.3.13 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-13">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-13" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.13 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Wed, 02 Sep 2026 12:56:35 GMT · x86: Wed, 02 Sep 2026 12:44:05 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-12" data-version="6.3.12" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-12">6.3.12</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="734273856 字节">700.3 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x64.exe" aria-label="下载影刀 6.3.12 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="711790400 字节">678.8 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x86.exe" aria-label="下载影刀 6.3.12 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-12">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-12" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.12 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:18（北京时间）<br>服务器文件修改时间：x64: Thu, 27 Aug 2026 06:47:10 GMT · x86: Thu, 27 Aug 2026 05:41:43 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-9" data-version="6.3.9" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-9">6.3.9</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="688408384 字节">656.5 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x64.exe" aria-label="下载影刀 6.3.9 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="660740416 字节">630.1 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x86.exe" aria-label="下载影刀 6.3.9 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-9">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-9" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.9 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:19（北京时间）<br>服务器文件修改时间：x64: Thu, 20 Aug 2026 12:21:54 GMT · x86: Thu, 20 Aug 2026 12:21:16 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-6" data-version="6.3.6" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-6">6.3.6</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="699087680 字节">666.7 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x64.exe" aria-label="下载影刀 6.3.6 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="670668608 字节">639.6 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x86.exe" aria-label="下载影刀 6.3.6 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-6">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-6" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.6 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:19（北京时间）<br>服务器文件修改时间：x64: Tue, 18 Aug 2026 12:14:16 GMT · x86: Tue, 18 Aug 2026 12:14:32 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-3-5" data-version="6.3.5" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-3-5">6.3.5</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="699116864 字节">666.7 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x64.exe" aria-label="下载影刀 6.3.5 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="670579008 字节">639.5 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x86.exe" aria-label="下载影刀 6.3.5 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-3-5">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-3-5" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.3.5 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:19（北京时间）<br>服务器文件修改时间：x64: Tue, 18 Aug 2026 05:07:35 GMT · x86: Tue, 18 Aug 2026 05:38:11 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-2-23" data-version="6.2.23" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-2-23">6.2.23</a></div><span class="source-label">官网记录</span></td>
+<td class="date-cell"><time>2026-07-29</time><span class="cell-caption">官方发布日期</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="631350080 字节">602.1 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x64.exe" aria-label="下载影刀 6.2.23 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="602620224 字节">574.7 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x86.exe" aria-label="下载影刀 6.2.23 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-2-23">更新日志<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-2-23" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.2.23 · 官方更新说明</h3><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a></div><pre>[更新内容]
+嗨，影刀的伙伴，好久不见，来看看 6.2 版本的新变化吧：
+新功能
+1. 智能元素：AI 辅助定位支持一键采纳修复。
+2. 影刀技能 (CLI版)：一行指令即可让外部 Agent 操控影刀运行应用、管理触发任务等。
+优化
+1. AI 搭建流程：网页自动化全面升级，包括验证码处理、文件上传/下载、日期选择及懒加载抓取等。
+2. AI 工作流：搭建时支持批量输入输出。
+[了解更多]
+https://www.yingdao.com/community/detaildiscuss?id=958598614209159168&amp;tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&amp;from=article
+[提示版本号]
+6.2.13</pre><p class="notes-meta">首次收录：2026-12-10 12:17（北京时间）<br>服务器文件修改时间：x64: Wed, 15 Jul 2026 10:22:39 GMT · x86: Wed, 15 Jul 2026 10:13:27 GMT</p></div></td></tr>
+<tr class="version-row" id="v6-0-30" data-version="6.0.30" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v6-0-30">6.0.30</a></div><span class="source-label">官网记录</span></td>
+<td class="date-cell"><time>2026-04-14</time><span class="cell-caption">官方发布日期</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="682084160 字节">650.5 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x64.exe" aria-label="下载影刀 6.0.30 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="653727552 字节">623.4 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x86.exe" aria-label="下载影刀 6.0.30 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v6-0-30">更新日志<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v6-0-30" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>6.0.30 · 官方更新说明</h3><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官网日志 ↗</a></div><pre>[更新内容]
+嗨，影刀的伙伴，好久不见，来看看6.0版本的新变化吧：
+新功能
+1. AI搭建流程：聊聊天，AI生成自动化流程
+2. AI辅助定位：为元素加入理解力
+3. AI工作流指令：每个流程都能融入AI超级引擎
+4. AI录屏生成需求文档：让需求，真正被看见
+5. 焕新UI（包含暗黑模式）：不仅好看，更多关怀
+优化
+1. 优化Web 正则、通配速度
+2. 支持android14及以上版本捕获元素
+3. 修复“发送文件到手机”指令运行偶现报错OSError:Errno subprocess
+4. 修复&quot;if手机包含&quot;指令，无法使用动态元素问题
+5. 修复手机U2连接模式，获取元素坐标不正确问题
+6. 支持捕获金蝶EAS表格
+[了解更多]
+https://www.yingdao.com/community/detaildiscuss?id=930292929100075008&amp;tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&amp;from=article
+[提示版本号]
+6.0.30</pre><p class="notes-meta">首次收录：2026-12-10 12:17（北京时间）<br>服务器文件修改时间：x64: Wed, 25 Mar 2026 09:36:24 GMT · x86: Wed, 25 Mar 2026 09:36:24 GMT</p></div></td></tr>
+<tr class="version-row" id="v5-23-33" data-version="5.23.33" data-x64="true" data-x86="true">
+<td class="version-cell"><div class="version-title"><a href="#v5-23-33">5.23.33</a></div><span class="source-label">链接发现</span></td>
+<td class="date-cell"><time>2026-12-10</time><span class="cell-caption">首次收录</span></td>
+<td class="asset-cell" data-label="Windows x64"><div class="asset"><span class="file-size" title="562286792 字节">536.2 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x64.exe" aria-label="下载影刀 5.23.33 x64 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="asset-cell" data-label="Windows x86"><div class="asset"><span class="file-size" title="538198216 字节">513.3 MiB</span><a class="download" href="https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x86.exe" aria-label="下载影刀 5.23.33 x86 官方安装包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>下载</span></a></div></td>
+<td class="notes-cell"><button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-v5-23-33">版本详情<span aria-hidden="true">↗</span></button></td>
+</tr>
+<tr class="notes-row" id="notes-v5-23-33" hidden><td colspan="5"><div class="notes-content"><div class="notes-heading"><h3>5.23.33 · 版本详情</h3></div><pre>该版本暂无公开更新说明。安装包地址与大小已通过官方链接探测收录。</pre><p class="notes-meta">首次收录：2026-12-10 12:19（北京时间）<br>服务器文件修改时间：x64: Mon, 06 Jan 2025 02:03:18 GMT · x86: Mon, 06 Jan 2025 02:03:18 GMT</p></div></td></tr></tbody></table><div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>没有找到匹配的版本</h3><p>试试更短的版本号，或切换架构筛选。</p><button id="clear-filters" type="button">清除筛选</button></div></div>
+      <div class="catalog-footer"><span>按版本号从新到旧排列</span><a href="versions.json">JSON 数据 <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <aside class="catalog-note"><span class="note-icon" aria-hidden="true">i</span><p>这里展示已收录的版本，不代表官方完整发行清单。官网未提供日志的版本会保留文件信息，并标明暂无公开更新说明。</p></aside>
+  </main>
+  <footer class="site-footer"><div><span class="footer-brand">ShadowBot Version</span><span>社区维护的影刀版本目录 · 安装包由官方服务器提供</span></div><a href="https://github.com/GuoKe416/ShadowBot-version" target="_blank" rel="noopener noreferrer">在 GitHub 查看项目 ↗</a></footer>
+</body>
+</html>

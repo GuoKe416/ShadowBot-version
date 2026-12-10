@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "versions": [
+    {
+      "version": "6.4.14",
+      "first_seen_at": "2026-12-10T04:17:08+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.4.14",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x64.exe",
+          "checked_at": "2026-12-10T04:18:06+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 736037696,
+          "last_modified": "Thu, 19 Nov 2026 04:00:23 GMT",
+          "etag": "\"76A78C8FBF1486E83F01A0BB7F8C27D9\"",
+          "content_range": "bytes 0-1/736037696",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.4.14",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x86.exe",
+          "checked_at": "2026-12-10T04:18:06+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 713190208,
+          "last_modified": "Thu, 19 Nov 2026 03:44:18 GMT",
+          "etag": "\"7B1D58EE04D5AC64D0F9576A50F379AB\"",
+          "content_range": "bytes 0-1/713190208",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-list",
+        "official-link"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看 6.4 版本的新变化吧：\n新功能\n1. AI 流程助手支持查看修改前后的变更，帮助你快速了解流程调整内容。\n2. AI 流程助手支持调用自定义指令，让流程生成更贴合实际需求。\n3. 创建本地副本后，可将流程中使用的云元素一键替换为本地元素副本。\n优化\n1. 优化 AI 流程助手的生成速度，缩短等待时间。\n2. 在线咨询工单的聊天窗口支持调整大小，方便灵活查看和处理对话。\n3. 修复发送邮件指令中，用户名和授权码未根据 SMTP 身份验证选项正确显示或隐藏的问题。\n4. 修复获取邮件指令中，邮箱配置项未根据邮箱类型正确显示或隐藏的问题。\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=1019415212110471168&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article\n[提示版本号]\n6.4.14",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "version": "6.3.39",
+      "first_seen_at": "2026-12-10T04:17:08+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.39",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x64.exe",
+          "checked_at": "2026-12-10T04:18:40+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734702400,
+          "last_modified": "Tue, 20 Oct 2026 04:24:43 GMT",
+          "etag": "\"3BA89FE93F73CE039B6648383A4BA287\"",
+          "content_range": "bytes 0-1/734702400",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.39",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x86.exe",
+          "checked_at": "2026-12-10T04:18:40+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 712140096,
+          "last_modified": "Tue, 20 Oct 2026 03:53:39 GMT",
+          "etag": "\"16BC86D4F0F6E0F66DEF15990ED4CBF3\"",
+          "content_range": "bytes 0-1/712140096",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-list",
+        "official-link"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看 6.3 版本的新变化吧：\n新功能\n1. AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。\n2. 新增「选择日期(AI)」指令：通过 AI 智能识别日期面板，自动定位并选择指定日期。（支持网页 / 桌面自动化、运行时智能修复）\n3. 影刀技能（CLI 版）：现已面向所有用户开放。可通过 Cursor、Claude Code 等 Agent 工具调用影刀，执行运行应用等操作。\n优化\n1. 优化 Chrome 悬浮层及 Java 窗口的匹配逻辑。\n2. 优化桌面元素的鼠标移动和键盘输入。\n3. \"打开手机 App\"指令支持多用户及 Activity。\n4. 修复微信元素捕获异常的问题。\n5. 修复南北 ERP 升级导致的元素偏移问题。\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=985848597913886720\n[提示版本号]\n6.3.5",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-10-29"
+    },
+    {
+      "version": "6.3.34",
+      "first_seen_at": "2026-12-10T04:17:08+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.34",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x64.exe",
+          "checked_at": "2026-12-10T04:18:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734529856,
+          "last_modified": "Sat, 10 Oct 2026 07:29:49 GMT",
+          "etag": "\"C80A2AA6C4C228BB11925F27948A6B25\"",
+          "content_range": "bytes 0-1/734529856",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.34",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x86.exe",
+          "checked_at": "2026-12-10T04:18:43+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711977792,
+          "last_modified": "Sat, 10 Oct 2026 07:56:11 GMT",
+          "etag": "\"883179E9DBC587CDF737A54030D959E1\"",
+          "content_range": "bytes 0-1/711977792",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-list",
+        "official-link"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看 6.3 版本的新变化吧：\n新功能\n1. AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。\n2. 新增「选择日期(AI)」指令：通过 AI 智能识别日期面板，自动定位并选择指定日期。（支持网页 / 桌面自动化、运行时智能修复）\n3. 影刀技能（CLI 版）：现已面向所有用户开放。可通过 Cursor、Claude Code 等 Agent 工具调用影刀，执行运行应用等操作。\n优化\n1. 优化 Chrome 悬浮层及 Java 窗口的匹配逻辑。\n2. 优化桌面元素的鼠标移动和键盘输入。\n3. \"打开手机 App\"指令支持多用户及 Activity。\n4. 修复微信元素捕获异常的问题。\n5. 修复南北 ERP 升级导致的元素偏移问题。\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=985848597913886720\n[提示版本号]\n6.3.5",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-10-16"
+    },
+    {
+      "version": "6.3.31",
+      "first_seen_at": "2026-12-10T04:18:45+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.31",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x64.exe",
+          "checked_at": "2026-12-10T04:18:45+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734407488,
+          "last_modified": "Wed, 23 Sep 2026 14:32:29 GMT",
+          "etag": "\"CDE857B8C78FEDDD6AA08344F2A343A0\"",
+          "content_range": "bytes 0-1/734407488",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.31",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.31-x86.exe",
+          "checked_at": "2026-12-10T04:18:45+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711919936,
+          "last_modified": "Wed, 23 Sep 2026 14:54:04 GMT",
+          "etag": "\"1FFCF1DE1754F62CB11334F39F50E1D6\"",
+          "content_range": "bytes 0-1/711919936",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.27",
+      "first_seen_at": "2026-12-10T04:18:48+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.27",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x64.exe",
+          "checked_at": "2026-12-10T04:18:48+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734306624,
+          "last_modified": "Tue, 22 Sep 2026 11:31:42 GMT",
+          "etag": "\"E59460BFC94CFBF3584ADA03C3CCA82C\"",
+          "content_range": "bytes 0-1/734306624",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.27",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.27-x86.exe",
+          "checked_at": "2026-12-10T04:18:48+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711752512,
+          "last_modified": "Tue, 22 Sep 2026 12:12:58 GMT",
+          "etag": "\"2DD1383C0659D3B18D085D913019171A\"",
+          "content_range": "bytes 0-1/711752512",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.22",
+      "first_seen_at": "2026-12-10T04:18:51+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.22",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x64.exe",
+          "checked_at": "2026-12-10T04:18:51+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734168896,
+          "last_modified": "Fri, 11 Sep 2026 13:32:44 GMT",
+          "etag": "\"8D83FD75B05EC4E9C8808906BEAC0785\"",
+          "content_range": "bytes 0-1/734168896",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.22",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.22-x86.exe",
+          "checked_at": "2026-12-10T04:18:51+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711978304,
+          "last_modified": "Fri, 11 Sep 2026 13:43:26 GMT",
+          "etag": "\"33032349E7307809F2081AB55C6EDAEB\"",
+          "content_range": "bytes 0-1/711978304",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.21",
+      "first_seen_at": "2026-12-10T04:18:52+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.21",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x64.exe",
+          "checked_at": "2026-12-10T04:18:52+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734362944,
+          "last_modified": "Fri, 11 Sep 2026 08:31:56 GMT",
+          "etag": "\"21EE7A281B8D6C0A1909D457AB9FB470\"",
+          "content_range": "bytes 0-1/734362944",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.21",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.21-x86.exe",
+          "checked_at": "2026-12-10T04:18:52+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711779648,
+          "last_modified": "Fri, 11 Sep 2026 10:44:18 GMT",
+          "etag": "\"49B767D1734DCB9037C4D77F29D4C0F0\"",
+          "content_range": "bytes 0-1/711779648",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.13",
+      "first_seen_at": "2026-12-10T04:18:57+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.13",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x64.exe",
+          "checked_at": "2026-12-10T04:18:57+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734315840,
+          "last_modified": "Wed, 02 Sep 2026 12:56:35 GMT",
+          "etag": "\"655A0C3391F07BCEBCE708F857E77C79\"",
+          "content_range": "bytes 0-1/734315840",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.13",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.13-x86.exe",
+          "checked_at": "2026-12-10T04:18:57+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711749440,
+          "last_modified": "Wed, 02 Sep 2026 12:44:05 GMT",
+          "etag": "\"D9862FEB99594AE674ED0DFD211F08B1\"",
+          "content_range": "bytes 0-1/711749440",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.12",
+      "first_seen_at": "2026-12-10T04:18:58+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.12",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x64.exe",
+          "checked_at": "2026-12-10T04:18:58+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 734273856,
+          "last_modified": "Thu, 27 Aug 2026 06:47:10 GMT",
+          "etag": "\"305B16D9D1D3EDDBF6B7A748B11EBC80\"",
+          "content_range": "bytes 0-1/734273856",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.12",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.12-x86.exe",
+          "checked_at": "2026-12-10T04:18:58+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 711790400,
+          "last_modified": "Thu, 27 Aug 2026 05:41:43 GMT",
+          "etag": "\"6C5258F642B76DDD7C8ECFFE2C036F33\"",
+          "content_range": "bytes 0-1/711790400",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.9",
+      "first_seen_at": "2026-12-10T04:19:00+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.9",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x64.exe",
+          "checked_at": "2026-12-10T04:19:00+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 688408384,
+          "last_modified": "Thu, 20 Aug 2026 12:21:54 GMT",
+          "etag": "\"6FED3ED6FB6E1A6051EE17B4E8D82AEE\"",
+          "content_range": "bytes 0-1/688408384",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.9",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.9-x86.exe",
+          "checked_at": "2026-12-10T04:19:00+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 660740416,
+          "last_modified": "Thu, 20 Aug 2026 12:21:16 GMT",
+          "etag": "\"4499E35D1B9E6F86BA53F9770A74AC2A\"",
+          "content_range": "bytes 0-1/660740416",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.6",
+      "first_seen_at": "2026-12-10T04:19:03+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.6",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x64.exe",
+          "checked_at": "2026-12-10T04:19:03+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 699087680,
+          "last_modified": "Tue, 18 Aug 2026 12:14:16 GMT",
+          "etag": "\"E6B7F7CE2D9CEE56B1A1B5F3B8089CF6\"",
+          "content_range": "bytes 0-1/699087680",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.6",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.6-x86.exe",
+          "checked_at": "2026-12-10T04:19:03+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 670668608,
+          "last_modified": "Tue, 18 Aug 2026 12:14:32 GMT",
+          "etag": "\"A3F09A3E4673E818706ADF7EC66ABC57\"",
+          "content_range": "bytes 0-1/670668608",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.3.5",
+      "first_seen_at": "2026-12-10T04:19:04+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.3.5",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x64.exe",
+          "checked_at": "2026-12-10T04:19:04+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 699116864,
+          "last_modified": "Tue, 18 Aug 2026 05:07:35 GMT",
+          "etag": "\"00A7684DDD903FEEC3D42BB56C85EF39\"",
+          "content_range": "bytes 0-1/699116864",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.3.5",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.5-x86.exe",
+          "checked_at": "2026-12-10T04:19:04+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 670579008,
+          "last_modified": "Tue, 18 Aug 2026 05:38:11 GMT",
+          "etag": "\"0ECAD992FE94E5D084E7ADDC94A4B4C4\"",
+          "content_range": "bytes 0-1/670579008",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
+      "version": "6.2.23",
+      "first_seen_at": "2026-12-10T04:17:08+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.2.23",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x64.exe",
+          "checked_at": "2026-12-10T04:19:07+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 631350080,
+          "last_modified": "Wed, 15 Jul 2026 10:22:39 GMT",
+          "etag": "\"6EF794513684F861353D8A10638530E1\"",
+          "content_range": "bytes 0-1/631350080",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.2.23",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.23-x86.exe",
+          "checked_at": "2026-12-10T04:19:07+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 602620224,
+          "last_modified": "Wed, 15 Jul 2026 10:13:27 GMT",
+          "etag": "\"8BE71D9B73D4170F24F7E35E19348671\"",
+          "content_range": "bytes 0-1/602620224",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-list",
+        "official-link"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看 6.2 版本的新变化吧：\n新功能\n1. 智能元素：AI 辅助定位支持一键采纳修复。\n2. 影刀技能 (CLI版)：一行指令即可让外部 Agent 操控影刀运行应用、管理触发任务等。\n优化\n1. AI 搭建流程：网页自动化全面升级，包括验证码处理、文件上传/下载、日期选择及懒加载抓取等。\n2. AI 工作流：搭建时支持批量输入输出。\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=958598614209159168&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article\n[提示版本号]\n6.2.13",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-07-29"
+    },
+    {
+      "version": "6.0.30",
+      "first_seen_at": "2026-12-10T04:17:08+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.0.30",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x64.exe",
+          "checked_at": "2026-12-10T04:19:08+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 682084160,
+          "last_modified": "Wed, 25 Mar 2026 09:36:24 GMT",
+          "etag": "\"370955C1FEE26BAAB03B970CE3567537\"",
+          "content_range": "bytes 0-1/682084160",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.0.30",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.0.30-x86.exe",
+          "checked_at": "2026-12-10T04:19:08+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 653727552,
+          "last_modified": "Wed, 25 Mar 2026 09:36:24 GMT",
+          "etag": "\"3CA615BA4699467C672620EDCE676F38\"",
+          "content_range": "bytes 0-1/653727552",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-list",
+        "official-link"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看6.0版本的新变化吧：\n新功能\n1. AI搭建流程：聊聊天，AI生成自动化流程\n2. AI辅助定位：为元素加入理解力\n3. AI工作流指令：每个流程都能融入AI超级引擎\n4. AI录屏生成需求文档：让需求，真正被看见\n5. 焕新UI（包含暗黑模式）：不仅好看，更多关怀\n优化\n1. 优化Web 正则、通配速度\n2. 支持android14及以上版本捕获元素\n3. 修复“发送文件到手机”指令运行偶现报错OSError:Errno subprocess\n4. 修复\"if手机包含\"指令，无法使用动态元素问题\n5. 修复手机U2连接模式，获取元素坐标不正确问题\n6. 支持捕获金蝶EAS表格\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=930292929100075008&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article\n[提示版本号]\n6.0.30",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-04-14"
+    },
+    {
+      "version": "5.23.33",
+      "first_seen_at": "2026-12-10T04:19:09+00:00",
+      "assets": {
+        "x64": {
+          "version": "5.23.33",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x64.exe",
+          "checked_at": "2026-12-10T04:19:09+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 562286792,
+          "last_modified": "Mon, 06 Jan 2025 02:03:18 GMT",
+          "etag": "\"D48C01B23124843506ED1A4BF2FD74A0\"",
+          "content_range": "bytes 0-1/562286792",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "5.23.33",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.23.33-x86.exe",
+          "checked_at": "2026-12-10T04:19:09+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 538198216,
+          "last_modified": "Mon, 06 Jan 2025 02:03:18 GMT",
+          "etag": "\"E225FC10621069D6136E1A4B5C894E0F\"",
+          "content_range": "bytes 0-1/538198216",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    }
+  ],
+  "checked_at": "2026-12-10T04:19:10+00:00",
+  "bases": {
+    "x64": "6.4.14",
+    "x86": "6.4.14"
+  },
+  "last_scan": {
+    "started_at": "2026-12-10T04:17:08+00:00",
+    "bases_before": {
+      "x64": "6.4.14",
+      "x86": "6.4.14"
+    },
+    "bases_after": {
+      "x64": "6.4.14",
+      "x86": "6.4.14"
+    },
+    "candidate_versions": 204,
+    "installer_links": 408,
+    "counts": {
+      "available": 30,
+      "not_found": 378,
+      "error": 0,
+      "invalid": 0
+    },
+    "new_assets": 30,
+    "pending_retries": 0,
+    "warnings": []
+  }
+}

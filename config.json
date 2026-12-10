@@ -1,0 +1,13 @@
+{
+  "repository": "GuoKe416/ShadowBot-version",
+  "site_url": "https://guoke416.github.io/ShadowBot-version/",
+  "official_list_url": "https://api.yingdao.com/api/v1/sys/client/list",
+  "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+  "initial_version": "6.4.14",
+  "minor_lookahead": 1,
+  "max_patch": 99,
+  "requests_per_second": 4,
+  "metadata_refresh_hours": 24,
+  "seed_versions": ["6.3.9", "5.23.33"],
+  "backfill_ranges": [{"major": 6, "minor": 3, "start_patch": 0, "end_patch": 99}]
+}
