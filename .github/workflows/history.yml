@@ -16,7 +16,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      majors: ${{ steps.matrix.outputs.majors }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - id: matrix
+        run: echo "majors=$(python -B scripts/history.py --matrix)" >> "$GITHUB_OUTPUT"
+
   scan:
+    needs: plan
     name: Historical scan ${{ matrix.major }}.x (x64 + x86)
     runs-on: ubuntu-latest
     timeout-minutes: 180
@@ -24,7 +38,7 @@ jobs:
       fail-fast: false
       max-parallel: 6
       matrix:
-        major: [6, 5, 4, 3, 2, 1]
+        major: ${{ fromJSON(needs.plan.outputs.majors) }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
@@ -50,7 +64,7 @@ jobs:
           retention-days: 30
 
   publish:
-    needs: scan
+    needs: [plan, scan]
     if: ${{ always() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15

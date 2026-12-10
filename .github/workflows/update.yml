@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/**'
+      - 'site/**'
       - 'tests/**'
       - 'docs/**'
       - 'data/**'

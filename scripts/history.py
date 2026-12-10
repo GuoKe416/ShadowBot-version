@@ -146,9 +146,14 @@ def main():
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--major", type=int)
     group.add_argument("--merge", type=Path)
+    group.add_argument("--matrix", action="store_true", help="Print major-version shards for GitHub Actions")
     parser.add_argument("--restart", action="store_true", help="Recheck links previously resolved by this shard")
     args = parser.parse_args()
-    if args.major is not None:
+    if args.matrix:
+        config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        state = json.loads((ROOT / ".state/probe.json").read_text(encoding="utf-8"))
+        print(json.dumps(list(range(upper_bound(config, state).major, config["history_scan"]["start_major"] - 1, -1))))
+    elif args.major is not None:
         scan_major(ROOT, args.major, args.restart)
     else:
         merge_history(ROOT, args.merge)
