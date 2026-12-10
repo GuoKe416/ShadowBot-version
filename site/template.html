@@ -9,6 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js" defer></script>
+  <script src="assets/ocean.js" type="module"></script>
 </head>
 <body class="coral-admin">
   <a class="skip-link" href="#catalog">跳到版本目录</a>
@@ -19,7 +20,7 @@
 
   <main class="main-content">
     <section class="page-heading" aria-labelledby="page-title"><div><p class="eyebrow"><span></span>SHADOWBOT FOR WINDOWS</p><h1 id="page-title">版本历史<span class="heading-dot">.</span></h1><p class="page-description">每一次更新，都有迹可循。<br class="mobile-break">安装包与更新记录，下载直达官方。</p></div>{{LATEST_DOWNLOAD}}</section>
-    <div class="catalog-overview"><p><strong>{{VERSION_COUNT}}</strong> 个版本<span class="meta-divider">/</span><strong>{{PACKAGE_COUNT}}</strong> 个安装包<span class="scope-tag">5.0 及以上</span></p><p class="sync-status"><span class="status-dot"></span>每小时第 25 分钟检测<span class="checked-time">{{CHECKED_AT}}</span></p></div>
+    <div class="catalog-overview"><p><strong>{{VERSION_COUNT}}</strong> 个版本<span class="meta-divider">/</span><strong>{{PACKAGE_COUNT}}</strong> 个安装包<span class="scope-tag">5.0 及以上</span></p><p class="sync-status"><span class="status-dot"></span>每小时自动检测<span class="checked-time">{{CHECKED_AT}}</span></p></div>
 
     <section id="catalog" class="catalog" aria-labelledby="catalog-title">
       <div class="toolbar"><label class="search-control"><span class="sr-only">搜索版本号</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="version-search" type="search" placeholder="搜索版本，例如 6.3.9" autocomplete="off"></label><label><span class="sr-only">筛选架构</span><select id="architecture-filter"><option value="all">全部架构</option><option value="x64">Windows x64</option><option value="x86">Windows x86</option></select></label><label><span class="sr-only">筛选更新日志</span><select id="notes-filter"><option value="all">全部更新日志</option><option value="yes">有公开更新日志</option><option value="no">暂无公开更新日志</option></select></label><button id="reset-filters" class="button secondary" type="button">重置</button></div>
@@ -30,7 +31,13 @@
       <noscript><p class="notice">浏览器未启用 JavaScript，全部版本及更新日志已直接展开。筛选和分页需要 JavaScript。</p></noscript>
     </section>
 
-    <footer class="page-footer"><p>项目由 <a href="https://www.yingdao.com/community/userCenter?userUuid=687223449269694466" target="_blank">GuoKe</a> 维护 · 安装包由影刀官方提供</p><nav aria-label="项目资源"><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官方更新日志 ↗</a><a href="versions.json">JSON 数据 ↗</a><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></footer>
+    <section class="ocean-panel" aria-labelledby="ocean-title">
+      <div class="ocean-heading"><div><h2 id="ocean-title">字符鲨鱼与鱼群<span aria-hidden="true">≈</span></h2><p id="ocean-hint">移动指针，或轻点水面。</p></div><button id="ocean-pause" class="ocean-pause" type="button" aria-controls="ascii-ocean" aria-pressed="false" hidden>暂停动效</button></div>
+      <div id="ascii-ocean" class="ocean-canvas"><p class="ocean-placeholder">一片安静的字符海洋，鱼群正在游来。<noscript>启用 JavaScript 后可查看。</noscript></p></div>
+      <a class="ocean-credit" href="https://leibox.pantoria.cn/docs/animations/ascii-sharks" target="_blank" rel="noopener noreferrer" aria-label="查看 LeiBox 字符鲨鱼与鱼群组件">ASCII OCEAN <span>·</span> LEIBOX ↗</a>
+    </section>
+
+    <footer class="page-footer"><p>项目由 <a href="https://www.yingdao.com/community/userCenter?userUuid=687223449269694466" target="_blank" rel="noopener noreferrer">GuoKe</a> 维护 · 安装包由影刀官方提供</p><nav aria-label="项目资源"><a href="https://www.yingdao.com/version/" target="_blank" rel="noopener noreferrer">官方更新日志 ↗</a><a href="versions.json">JSON 数据 ↗</a><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.yingdao.com/community/userCenter?userUuid=687223449269694466" target="_blank" rel="noopener noreferrer">开发者主页 ↗</a></nav></footer>
   </main>
 </body>
 </html>
