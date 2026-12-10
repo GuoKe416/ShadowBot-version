@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 from pathlib import Path
 import sys
@@ -75,7 +75,11 @@ def scan_major(root: Path, major: int, restart: bool = False, client=None) -> di
         if attempt:
             todo = [(version, arch) for version, arch in pairs if f"{version}/{arch}" in errors]
         with ThreadPoolExecutor(max_workers=settings["workers_per_shard"]) as executor:
-            for index, result in enumerate(executor.map(probe, todo), 1):
+            # Submit in descending order, but persist each finished request immediately.
+            # A slow connection must not hold completed results behind it in memory.
+            futures = [executor.submit(probe, pair) for pair in todo]
+            for index, future in enumerate(as_completed(futures), 1):
+                result = future.result()
                 key = f"{result['version']}/{result['architecture']}"
                 if result["status"] == "available":
                     available[key] = result

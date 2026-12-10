@@ -1036,7 +1036,7 @@
       ]
     }
   ],
-  "checked_at": "2026-12-10T05:32:47+00:00",
+  "checked_at": "2026-12-10T05:40:20+00:00",
   "bases": {
     "x64": "6.4.14",
     "x86": "6.4.14"
@@ -1065,7 +1065,7 @@
   },
   "history_scan": {
     "started_at": "2026-12-10T05:03:57+00:00",
-    "checked_at": "2026-12-10T05:05:54+00:00",
+    "checked_at": "2026-12-10T05:38:27+00:00",
     "lower_bound": "1.0.0",
     "upper_bound": "6.4.14",
     "max_minor": 99,
@@ -1076,15 +1076,105 @@
     ],
     "candidate_versions": 50415,
     "installer_links": 100830,
-    "checked_links": 830,
-    "remaining_links": 100000,
+    "checked_links": 52330,
+    "remaining_links": 48500,
     "counts": {
       "available": 50,
-      "not_found": 780,
-      "error": 0
+      "not_found": 52258,
+      "error": 22
     },
     "complete": false,
     "shards": [
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 1,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:38:27+00:00",
+        "candidate_versions": 10000,
+        "installer_links": 20000,
+        "counts": {
+          "available": 0,
+          "not_found": 8895,
+          "error": 5
+        },
+        "complete": false
+      },
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 2,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:37:13+00:00",
+        "candidate_versions": 10000,
+        "installer_links": 20000,
+        "counts": {
+          "available": 0,
+          "not_found": 10800,
+          "error": 0
+        },
+        "complete": false
+      },
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 3,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:32:31+00:00",
+        "candidate_versions": 10000,
+        "installer_links": 20000,
+        "counts": {
+          "available": 0,
+          "not_found": 9995,
+          "error": 5
+        },
+        "complete": false
+      },
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 4,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:38:25+00:00",
+        "candidate_versions": 10000,
+        "installer_links": 20000,
+        "counts": {
+          "available": 0,
+          "not_found": 10088,
+          "error": 12
+        },
+        "complete": false
+      },
+      {
+        "signature": {
+          "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",
+          "major": 5,
+          "max_minor": 99,
+          "max_patch": 99
+        },
+        "upper_bound": "6.4.14",
+        "checked_at": "2026-12-10T05:38:19+00:00",
+        "candidate_versions": 10000,
+        "installer_links": 20000,
+        "counts": {
+          "available": 0,
+          "not_found": 11700,
+          "error": 0
+        },
+        "complete": false
+      },
       {
         "signature": {
           "download_base_url": "https://winrobot-pub-a-oss.winrobot360.com/client/install",

@@ -15,7 +15,7 @@
     "max_minor": 99,
     "max_patch": 99,
     "requests_per_second_per_shard": 8,
-    "workers_per_shard": 12,
+    "workers_per_shard": 32,
     "checkpoint_links": 100
   }
 }
