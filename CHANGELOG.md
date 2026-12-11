@@ -1,6 +1,17 @@
 # 已收录的全部版本
 
-[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-11 16:05（北京时间）
+[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-11 17:05（北京时间）
+
+## 6.4.22
+
+2026-12-11 16:21（UTC+8）
+
+- Windows x64：[下载 · 702.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x64.exe)
+- Windows x86：[下载 · 680.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x86.exe)
+
+```text
+该版本暂无公开更新说明。
+```
 
 ## 6.4.14
 

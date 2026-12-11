@@ -2,6 +2,45 @@
   "schema_version": 1,
   "versions": [
     {
+      "version": "6.4.22",
+      "first_seen_at": "2026-12-11T09:05:10+00:00",
+      "assets": {
+        "x64": {
+          "version": "6.4.22",
+          "architecture": "x64",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x64.exe",
+          "checked_at": "2026-12-11T09:05:10+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 736267584,
+          "last_modified": "Fri, 11 Dec 2026 08:21:55 GMT",
+          "etag": "\"F82C37CA91584EB200F750B1E1E948CC\"",
+          "content_range": "bytes 0-1/736267584",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        },
+        "x86": {
+          "version": "6.4.22",
+          "architecture": "x86",
+          "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x86.exe",
+          "checked_at": "2026-12-11T09:05:10+00:00",
+          "head_status": 200,
+          "range_status": 206,
+          "size_bytes": 713513280,
+          "last_modified": "Fri, 11 Dec 2026 08:17:59 GMT",
+          "etag": "\"57284CECF20CBDEA80E6A9F1882C7A4B\"",
+          "content_range": "bytes 0-1/713513280",
+          "first_bytes": "4d5a",
+          "mz_header": true,
+          "status": "available"
+        }
+      },
+      "sources": [
+        "official-link"
+      ]
+    },
+    {
       "version": "6.4.14",
       "first_seen_at": "2026-12-10T04:17:08+00:00",
       "assets": {
@@ -5038,30 +5077,30 @@
       ]
     }
   ],
-  "checked_at": "2026-12-11T08:05:25+00:00",
+  "checked_at": "2026-12-11T09:05:29+00:00",
   "bases": {
-    "x64": "6.4.14",
-    "x86": "6.4.14"
+    "x64": "6.4.22",
+    "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-11T08:01:08+00:00",
+    "started_at": "2026-12-11T09:01:18+00:00",
     "bases_before": {
       "x64": "6.4.14",
       "x86": "6.4.14"
     },
     "bases_after": {
-      "x64": "6.4.14",
-      "x86": "6.4.14"
+      "x64": "6.4.22",
+      "x86": "6.4.22"
     },
     "candidate_versions": 102,
     "installer_links": 203,
     "counts": {
-      "available": 0,
-      "not_found": 200,
+      "available": 2,
+      "not_found": 198,
       "error": 1,
       "invalid": 2
     },
-    "new_assets": 0,
+    "new_assets": 2,
     "pending_retries": 3,
     "warnings": []
   },
