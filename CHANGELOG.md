@@ -1,6 +1,6 @@
 # 已收录的全部版本
 
-[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-10 17:27（北京时间）
+[打开完整网页](https://guoke416.github.io/ShadowBot-version/) · 最后检测：2026-12-11 09:54（北京时间）
 
 ## 6.4.14
 
