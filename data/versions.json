@@ -9,7 +9,7 @@
           "version": "6.4.22",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x64.exe",
-          "checked_at": "2026-12-11T09:05:10+00:00",
+          "checked_at": "2026-12-12T10:05:51+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 736267584,
@@ -24,7 +24,7 @@
           "version": "6.4.22",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x86.exe",
-          "checked_at": "2026-12-11T09:05:10+00:00",
+          "checked_at": "2026-12-12T10:05:51+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 713513280,
@@ -5077,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-12T09:03:41+00:00",
+  "checked_at": "2026-12-12T10:05:57+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-12T09:01:09+00:00",
+    "started_at": "2026-12-12T10:01:09+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5092,10 +5092,10 @@
       "x64": "6.4.22",
       "x86": "6.4.22"
     },
-    "candidate_versions": 102,
-    "installer_links": 203,
+    "candidate_versions": 103,
+    "installer_links": 205,
     "counts": {
-      "available": 0,
+      "available": 2,
       "not_found": 200,
       "error": 1,
       "invalid": 2
