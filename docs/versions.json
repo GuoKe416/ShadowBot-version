@@ -5077,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-16T14:03:28+00:00",
+  "checked_at": "2026-12-16T15:04:27+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-16T14:01:06+00:00",
+    "started_at": "2026-12-16T15:01:22+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5092,10 +5092,10 @@
       "x64": "6.4.22",
       "x86": "6.4.22"
     },
-    "candidate_versions": 103,
-    "installer_links": 205,
+    "candidate_versions": 102,
+    "installer_links": 203,
     "counts": {
-      "available": 2,
+      "available": 0,
       "not_found": 200,
       "error": 1,
       "invalid": 2
