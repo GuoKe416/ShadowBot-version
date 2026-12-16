@@ -16,15 +16,7 @@
     "5.17.45/x86": {
       "version": "5.17.45",
       "architecture": "x86"
-    },
-    "6.5.11/x86": {
-      "version": "6.5.11",
-      "architecture": "x86"
-    },
-    "6.5.10/x64": {
-      "version": "6.5.10",
-      "architecture": "x64"
     }
   },
-  "checked_at": "2026-12-16T10:08:44+00:00"
+  "checked_at": "2026-12-16T11:14:40+00:00"
 }
