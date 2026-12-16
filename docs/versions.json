@@ -5077,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-15T23:03:51+00:00",
+  "checked_at": "2026-12-16T00:03:16+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-15T23:01:12+00:00",
+    "started_at": "2026-12-16T00:01:09+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5096,12 +5096,12 @@
     "installer_links": 203,
     "counts": {
       "available": 0,
-      "not_found": 199,
-      "error": 2,
+      "not_found": 200,
+      "error": 1,
       "invalid": 2
     },
     "new_assets": 0,
-    "pending_retries": 4,
+    "pending_retries": 3,
     "warnings": []
   },
   "history_scan": {
