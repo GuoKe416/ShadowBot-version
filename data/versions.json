@@ -1706,7 +1706,7 @@
           "version": "5.30.26",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x86.exe",
-          "checked_at": "2026-12-20T15:10:02+00:00",
+          "checked_at": "2026-12-21T17:03:10+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 605108032,
@@ -1715,14 +1715,13 @@
           "content_range": "bytes 0-1/605108032",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         },
         "x64": {
           "version": "5.30.26",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x64.exe",
-          "checked_at": "2026-12-20T15:10:02+00:00",
+          "checked_at": "2026-12-21T17:03:10+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 633822016,
@@ -1731,8 +1730,7 @@
           "content_range": "bytes 0-1/633822016",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         }
       },
       "sources": [
@@ -2863,7 +2861,7 @@
           "version": "5.25.36",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x64.exe",
-          "checked_at": "2026-12-20T15:32:28+00:00",
+          "checked_at": "2026-12-21T17:03:13+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 624048840,
@@ -2872,14 +2870,13 @@
           "content_range": "bytes 0-1/624048840",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         },
         "x86": {
           "version": "5.25.36",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x86.exe",
-          "checked_at": "2026-12-20T15:11:36+00:00",
+          "checked_at": "2026-12-21T17:03:13+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 595285704,
@@ -2888,8 +2885,7 @@
           "content_range": "bytes 0-1/595285704",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         }
       },
       "sources": [
@@ -5081,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-21T16:12:22+00:00",
+  "checked_at": "2026-12-21T17:03:17+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-21T15:55:26+00:00",
+    "started_at": "2026-12-21T17:01:13+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5096,16 +5092,16 @@
       "x64": "6.4.22",
       "x86": "6.4.22"
     },
-    "candidate_versions": 230,
-    "installer_links": 460,
+    "candidate_versions": 104,
+    "installer_links": 207,
     "counts": {
-      "available": 253,
+      "available": 4,
       "not_found": 200,
-      "error": 5,
+      "error": 1,
       "invalid": 2
     },
     "new_assets": 0,
-    "pending_retries": 7,
+    "pending_retries": 3,
     "warnings": []
   },
   "history_scan": {
