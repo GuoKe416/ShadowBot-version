@@ -5077,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-21T14:06:24+00:00",
+  "checked_at": "2026-12-21T15:02:55+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-21T14:01:11+00:00",
+    "started_at": "2026-12-21T15:01:14+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5097,8 +5097,8 @@
     "counts": {
       "available": 0,
       "not_found": 200,
-      "error": 3,
-      "invalid": 0
+      "error": 1,
+      "invalid": 2
     },
     "new_assets": 0,
     "pending_retries": 3,
