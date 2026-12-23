@@ -1706,7 +1706,7 @@
           "version": "5.30.26",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x86.exe",
-          "checked_at": "2026-12-22T18:04:32+00:00",
+          "checked_at": "2026-12-23T19:04:39+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 605108032,
@@ -1721,7 +1721,7 @@
           "version": "5.30.26",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.30.26-x64.exe",
-          "checked_at": "2026-12-22T18:04:32+00:00",
+          "checked_at": "2026-12-23T19:04:39+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 633822016,
@@ -2861,7 +2861,7 @@
           "version": "5.25.36",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x64.exe",
-          "checked_at": "2026-12-22T18:04:34+00:00",
+          "checked_at": "2026-12-23T19:04:42+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 624048840,
@@ -2876,7 +2876,7 @@
           "version": "5.25.36",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-5.25.36-x86.exe",
-          "checked_at": "2026-12-22T18:04:34+00:00",
+          "checked_at": "2026-12-23T19:04:42+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 595285704,
@@ -5077,13 +5077,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-23T18:08:19+00:00",
+  "checked_at": "2026-12-23T19:04:46+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-23T18:01:13+00:00",
+    "started_at": "2026-12-23T19:01:09+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5092,16 +5092,16 @@
       "x64": "6.4.22",
       "x86": "6.4.22"
     },
-    "candidate_versions": 186,
-    "installer_links": 372,
+    "candidate_versions": 104,
+    "installer_links": 207,
     "counts": {
-      "available": 169,
-      "not_found": 200,
-      "error": 1,
+      "available": 4,
+      "not_found": 198,
+      "error": 3,
       "invalid": 2
     },
     "new_assets": 0,
-    "pending_retries": 3,
+    "pending_retries": 5,
     "warnings": []
   },
   "history_scan": {
