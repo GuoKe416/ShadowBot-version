@@ -8,11 +8,11 @@
 
 ## 最近 5 次版本更新
 
-最后检测：**2026-12-29 13:06（北京时间）** · 已收录 **130** 个版本 / **259** 个可用安装包。
+最后检测：**2026-12-29 14:05（北京时间）** · 已收录 **130** 个版本 / **259** 个可用安装包。
 
 | 版本 | 时间（UTC+8） | Windows x64 | Windows x86 | 更新说明 |
 | --- | --- | --- | --- | --- |
-| [6.4.22](https://guoke416.github.io/ShadowBot-version/#v6-4-22) | 2026-12-11 16:21 | [下载 · 702.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x64.exe) | [下载 · 680.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x86.exe) | [暂无公开更新说明](https://guoke416.github.io/ShadowBot-version/#v6-4-22) |
+| [6.4.22](https://guoke416.github.io/ShadowBot-version/#v6-4-22) | 2026-12-11 16:21 | [下载 · 702.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x64.exe) | [下载 · 680.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.22-x86.exe) | [AI 流程助手支持查看修改前后的变更，帮助你快速了解流程调整内容。](https://guoke416.github.io/ShadowBot-version/#v6-4-22) |
 | [6.4.14](https://guoke416.github.io/ShadowBot-version/#v6-4-14) | 2026-11-19 12:00 | [下载 · 701.9 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x64.exe) | [下载 · 680.2 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.4.14-x86.exe) | [AI 流程助手支持查看修改前后的变更，帮助你快速了解流程调整内容。](https://guoke416.github.io/ShadowBot-version/#v6-4-14) |
 | [6.3.39](https://guoke416.github.io/ShadowBot-version/#v6-3-39) | 2026-10-20 12:24 | [下载 · 700.7 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x64.exe) | [下载 · 679.1 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.39-x86.exe) | [AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。](https://guoke416.github.io/ShadowBot-version/#v6-3-39) |
 | [6.3.34](https://guoke416.github.io/ShadowBot-version/#v6-3-34) | 2026-10-10 15:56 | [下载 · 700.5 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x64.exe) | [下载 · 679.0 MiB](https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.3.34-x86.exe) | [AI 搭建流程升级为「AI 流程助手」：支持修改可视化指令、全局编辑多个流程等，快来体验吧。](https://guoke416.github.io/ShadowBot-version/#v6-3-34) |

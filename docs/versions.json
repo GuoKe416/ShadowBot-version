@@ -37,8 +37,12 @@
         }
       },
       "sources": [
-        "official-link"
-      ]
+        "official-link",
+        "official-list"
+      ],
+      "changelog": "[更新内容]\n嗨，影刀的伙伴，好久不见，来看看 6.4 版本的新变化吧：\n新功能\n1. AI 流程助手支持查看修改前后的变更，帮助你快速了解流程调整内容。\n2. AI 流程助手支持调用自定义指令，让流程生成更贴合实际需求。\n3. 创建本地副本后，可将流程中使用的云元素一键替换为本地元素副本。\n优化\n1. 优化 AI 流程助手的生成速度，缩短等待时间。\n2. 在线咨询工单的聊天窗口支持调整大小，方便灵活查看和处理对话。\n3. 修复发送邮件指令中，用户名和授权码未根据 SMTP 身份验证选项正确显示或隐藏的问题。\n4. 修复获取邮件指令中，邮箱配置项未根据邮箱类型正确显示或隐藏的问题。\n[了解更多]\nhttps://www.yingdao.com/community/detaildiscuss?id=1019415212110471168&tag=%E5%AE%98%E6%96%B9%E8%B5%84%E8%AE%AF&from=article\n[提示版本号]\n6.4.14",
+      "changelog_source": "https://www.yingdao.com/version/",
+      "published_at": "2026-12-29"
     },
     {
       "version": "6.4.14",
@@ -5077,13 +5081,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-29T05:06:50+00:00",
+  "checked_at": "2026-12-29T06:05:09+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-29T05:01:03+00:00",
+    "started_at": "2026-12-29T06:01:08+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5096,12 +5100,12 @@
     "installer_links": 203,
     "counts": {
       "available": 0,
-      "not_found": 198,
-      "error": 3,
+      "not_found": 200,
+      "error": 1,
       "invalid": 2
     },
     "new_assets": 0,
-    "pending_retries": 5,
+    "pending_retries": 3,
     "warnings": []
   },
   "history_scan": {
