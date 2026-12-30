@@ -575,7 +575,7 @@
           "version": "6.2.22",
           "architecture": "x64",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x64.exe",
-          "checked_at": "2026-12-29T22:04:24+00:00",
+          "checked_at": "2026-12-30T23:58:42+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 631330112,
@@ -584,14 +584,13 @@
           "content_range": "bytes 0-1/631330112",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         },
         "x86": {
           "version": "6.2.22",
           "architecture": "x86",
           "url": "https://winrobot-pub-a-oss.winrobot360.com/client/install/ShadowBot-6.2.22-x86.exe",
-          "checked_at": "2026-12-29T22:04:24+00:00",
+          "checked_at": "2026-12-30T23:58:42+00:00",
           "head_status": 200,
           "range_status": 206,
           "size_bytes": 602597696,
@@ -600,8 +599,7 @@
           "content_range": "bytes 0-1/602597696",
           "first_bytes": "4d5a",
           "mz_header": true,
-          "status": "available",
-          "last_probe_error": "<urlopen error timed out>"
+          "status": "available"
         }
       },
       "sources": [
@@ -5083,13 +5081,13 @@
       ]
     }
   ],
-  "checked_at": "2026-12-30T23:09:28+00:00",
+  "checked_at": "2026-12-30T23:58:46+00:00",
   "bases": {
     "x64": "6.4.22",
     "x86": "6.4.22"
   },
   "last_scan": {
-    "started_at": "2026-12-30T23:01:24+00:00",
+    "started_at": "2026-12-30T23:52:14+00:00",
     "bases_before": {
       "x64": "6.4.22",
       "x86": "6.4.22"
@@ -5098,11 +5096,11 @@
       "x64": "6.4.22",
       "x86": "6.4.22"
     },
-    "candidate_versions": 137,
-    "installer_links": 273,
+    "candidate_versions": 103,
+    "installer_links": 205,
     "counts": {
-      "available": 68,
-      "not_found": 200,
+      "available": 2,
+      "not_found": 198,
       "error": 3,
       "invalid": 2
     },
